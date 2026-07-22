@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "prebuild": "node scripts/db-setup.mjs",
+    "prebuild": "test -f src/config/db/schema.ts || node scripts/db-setup.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
