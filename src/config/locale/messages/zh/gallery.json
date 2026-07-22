@@ -1,0 +1,120 @@
+{
+  "nav": {
+    "skins": "皮肤库",
+    "install": "安装指南"
+  },
+  "hero": {
+    "headline": "你的 Codex，你的画布",
+    "subheadline": "免费、精美的 Codex 桌面端背景皮肤。浏览、下载、一键应用。",
+    "cta": "浏览皮肤",
+    "secondary": "安装指南"
+  },
+  "featured": {
+    "title": "精选皮肤",
+    "description": "精心挑选的主题，让你的编码体验焕然一新。",
+    "view_all": "查看全部皮肤"
+  },
+  "how_it_works": {
+    "title": "三步让 Codex 焕然一新",
+    "step1_title": "安装工具",
+    "step1_desc": "从 GitHub 下载 Codex Dream Skin — 支持 macOS 和 Windows。",
+    "step2_title": "选一款皮肤",
+    "step2_desc": "浏览画廊，下载任何你喜欢的皮肤。全部免费，无需登录。",
+    "step3_title": "一键应用",
+    "step3_desc": "从菜单栏或系统托盘一键切换。搞定。"
+  },
+  "gallery": {
+    "title": "皮肤画廊",
+    "description": "所有皮肤均可免费下载，无需登录。",
+    "all": "全部",
+    "no_results": "该分类暂无皮肤。",
+    "download": "下载",
+    "download_free": "免费下载",
+    "file_size": "文件大小",
+    "resolution": "分辨率",
+    "format": "格式",
+    "platform": "支持平台",
+    "author": "作者",
+    "license": "许可",
+    "back_to_gallery": "返回画廊",
+    "related": "你可能还喜欢"
+  },
+  "categories": {
+    "gothic": "哥特",
+    "anime": "动漫",
+    "minimal": "极简",
+    "sci-fi": "科幻",
+    "dark": "暗色",
+    "abstract": "抽象",
+    "nature": "自然",
+    "pop-culture": "流行文化"
+  },
+  "skins": {
+    "gothic-cathedral": {
+      "title": "哥特大教堂",
+      "description": "庄严的大教堂世界地平线，专为专注工作打造。暗黑哥特尖塔与空灵迷雾营造沉浸式编码氛围。"
+    },
+    "pink-sakura": {
+      "title": "粉色樱花",
+      "description": "柔和粉色美学搭配精致樱花，暖暖的浪漫色调。给创意编码一个梦幻工作空间。"
+    },
+    "fortune-god": {
+      "title": "财神驾到",
+      "description": "中国新年主题皮肤，财神爷坐镇。给你的代码带来财运和好运气。"
+    },
+    "red-sci-fi": {
+      "title": "红色科幻",
+      "description": "大胆的红色未来主义主题，搭配全息元素和壮阔地平线。干净、现代、令人振奋。"
+    },
+    "green-leaf": {
+      "title": "绿叶清风",
+      "description": "清新绿色自然主题，搭配柔和的叶片装饰。宁静淡雅，最适合专注的深度工作。"
+    },
+    "enfp-creative": {
+      "title": "ENFP 创意达人",
+      "description": "色彩活泼、充满能量的创意主题，灵感来自 ENFP 人格。尽情脑暴、快速原型、欢乐出品。"
+    },
+    "purple-butterfly": {
+      "title": "紫蝶梦境",
+      "description": "梦幻紫蓝渐变搭配星光与蝴蝶。在令人着迷的空间里尽情写代码。"
+    },
+    "cyan-miku": {
+      "title": "青绿初音",
+      "description": "鲜艳的青蓝色调，灵感来自虚拟偶像美学。和你最爱的虚拟伙伴一起写代码。"
+    },
+    "stage-dark-gold": {
+      "title": "舞台黑金",
+      "description": "奢华的黑金剧场主题，配以戏剧性舞台灯光。优雅而霸气。"
+    }
+  },
+  "faq": {
+    "title": "常见问题",
+    "what_is_q": "什么是 Codex Dream Skin？",
+    "what_is_a": "一个开源工具，通过本地 CDP 注入为 Codex 桌面端添加精美背景。不修改任何官方二进制文件。",
+    "safe_q": "使用安全吗？",
+    "safe_a": "安全。仅使用本机回环 CDP 注入——不需要网络连接，不修改二进制文件，不改变代码签名。所有 UI 控件保持原生。",
+    "platforms_q": "支持哪些平台？",
+    "platforms_a": "macOS 和 Windows。工具提供原生菜单栏（macOS）或系统托盘（Windows）集成。",
+    "custom_q": "可以用自己的图片吗？",
+    "custom_a": "当然可以。任何 16:9 图片都行，推荐 2560x1440 以获得最佳效果。",
+    "free_q": "皮肤真的免费吗？",
+    "free_a": "是的。本站所有皮肤均可免费下载使用。Codex Dream Skin 工具本身采用 MIT 许可证。"
+  },
+  "cta": {
+    "headline": "让 Codex 真正属于你",
+    "subheadline": "下载一款皮肤，一键应用，在令你心动的环境里写代码。",
+    "button": "浏览全部皮肤"
+  },
+  "footer": {
+    "tagline": "免费 Codex 皮肤。",
+    "gallery": "画廊",
+    "all_skins": "全部皮肤",
+    "install_guide": "安装指南",
+    "resources": "资源",
+    "github_tool": "Dream Skin 工具",
+    "about": "关于",
+    "legal": "法律",
+    "privacy": "隐私政策",
+    "terms": "服务条款"
+  }
+}

@@ -1,0 +1,58 @@
+export const meta = {
+  title: '安装指南',
+  description: '如何安装和使用 Codex Dream Skin 为 Codex 桌面端应用主题。',
+  updated_at: '2026-07-22',
+};
+
+## 什么是 Codex Dream Skin？
+
+Codex Dream Skin 是一个开源工具，为 Codex 桌面端添加精美背景主题。通过本机 CDP 注入实现——不修改任何官方二进制文件。
+
+- **GitHub:** [Fei-Away/Codex-Dream-Skin](https://github.com/Fei-Away/Codex-Dream-Skin)
+- **许可证:** MIT
+- **支持平台:** macOS（Apple Silicon 和 Intel）及 Windows
+
+## macOS 安装
+
+1. 下载或克隆仓库
+2. 打开 `macos/` 文件夹
+3. 双击 `Install Codex Dream Skin.command`
+4. 工具安装到 `~/.codex/codex-dream-skin-studio/`
+5. 菜单栏出现图标——点击管理主题
+
+### 命令行切换主题
+
+```bash
+~/.codex/codex-dream-skin-studio/scripts/switch-theme-macos.sh \
+  --id preset-gothic-void-crusade
+```
+
+## Windows 安装
+
+1. 下载或克隆仓库
+2. 打开 PowerShell 执行：
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\windows\scripts\install-dream-skin.ps1
+powershell -ExecutionPolicy Bypass -File .\windows\scripts\start-dream-skin.ps1
+```
+
+3. 系统托盘出现图标，用于管理主题
+
+## 使用下载的皮肤
+
+1. 从本站下载皮肤图片（2560x1440 JPEG）
+2. 打开 Dream Skin 菜单（macOS 菜单栏 / Windows 系统托盘）
+3. 选择「更换背景图」并选择下载的图片
+4. 主题立即生效——所有 Codex UI 控件保持原生
+
+## 恢复原始外观
+
+随时点击菜单栏/系统托盘中的「恢复」即可回到默认 Codex 外观。
+
+## 安全说明
+
+- CDP 仅绑定 `127.0.0.1`——无网络暴露
+- 不修改 `.app`、`app.asar` 或代码签名
+- 不会改变 API Key 或模型供应商设置
+- Codex 更新后请先恢复再验证
