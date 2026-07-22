@@ -23,7 +23,13 @@ export async function generateMetadata({
   const urlFor = (loc: string) =>
     loc === defaultLocale ? envConfigs.app_url : `${envConfigs.app_url}/${loc}`;
 
+  const title =
+    locale === 'zh'
+      ? 'Codex 皮肤与桌面主题免费下载 | TheCodexSkin'
+      : 'Free Codex Skins & Desktop Themes | TheCodexSkin';
+
   return {
+    title,
     description: t('hero.subheadline'),
     alternates: {
       canonical: urlFor(locale),

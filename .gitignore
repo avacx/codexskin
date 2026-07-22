@@ -60,3 +60,4 @@ wrangler.jsonc
 .playwright-mcp
 homepage-full.png
 zh-homepage.png
+.cache/

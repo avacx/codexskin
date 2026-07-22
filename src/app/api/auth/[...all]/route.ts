@@ -10,11 +10,19 @@ async function getHandler() {
 }
 
 export async function GET(req: Request) {
-  const handler = await getHandler();
-  return handler.GET(req);
+  try {
+    const handler = await getHandler();
+    return handler.GET(req);
+  } catch {
+    return Response.json({ session: null, user: null });
+  }
 }
 
 export async function POST(req: Request) {
-  const handler = await getHandler();
-  return handler.POST(req);
+  try {
+    const handler = await getHandler();
+    return handler.POST(req);
+  } catch {
+    return Response.json({ session: null, user: null });
+  }
 }

@@ -11,10 +11,7 @@ import {
  * File naming: `<slug>.<locale>.mdx` (falls back to the default locale).
  * Register every local post slug here — it drives loading and static params.
  */
-export const BLOG_POST_SLUGS = [
-  'what-is-shipany',
-  'blocks-vs-components',
-] as const;
+export const BLOG_POST_SLUGS = [] as const;
 
 export type BlogPostMeta = {
   title: string;
