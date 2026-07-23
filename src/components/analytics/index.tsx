@@ -3,7 +3,7 @@ import { getAllConfigs } from '@/modules/config/service';
 import { GoogleAnalytics } from './google-analytics';
 import { Plausible } from './plausible';
 
-const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || '';
+const GA_MEASUREMENT_ID = 'G-793FJMH4SQ';
 
 export async function Analytics() {
   let gaId = GA_MEASUREMENT_ID;
