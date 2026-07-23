@@ -3,16 +3,21 @@ import { getAllConfigs } from '@/modules/config/service';
 import { GoogleAnalytics } from './google-analytics';
 import { Plausible } from './plausible';
 
-// Server component — reads the merged env+DB config (1h-cached in the
-// config service, so no per-request DB hit) and renders whichever
-// provider scripts have non-empty IDs configured. Drop this into the
-// root layout's <body>; no client/admin gating yet (analytics IDs are
-// public anyway and admin pages are a small slice of traffic).
+const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || '';
+
 export async function Analytics() {
-  const configs = await getAllConfigs();
-  const gaId = configs.google_analytics_id?.trim();
-  const plausibleDomain = configs.plausible_domain?.trim();
-  const plausibleSrc = configs.plausible_src?.trim();
+  let gaId = GA_MEASUREMENT_ID;
+  let plausibleDomain = '';
+  let plausibleSrc: string | undefined;
+
+  try {
+    const configs = await getAllConfigs();
+    gaId = configs.google_analytics_id?.trim() || gaId;
+    plausibleDomain = configs.plausible_domain?.trim() || '';
+    plausibleSrc = configs.plausible_src?.trim() || undefined;
+  } catch {
+    // DB unavailable — fall back to env-based GA ID
+  }
 
   if (!gaId && !plausibleDomain) return null;
 
