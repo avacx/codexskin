@@ -24,7 +24,9 @@ export function getSkinBySlug(slug: string): CatalogSkin | undefined {
 }
 
 export function getFeaturedSkins(): CatalogSkin[] {
-  return allSkins.filter((s) => s.featured);
+  return [...allSkins]
+    .sort((a, b) => b.downloadCount - a.downloadCount)
+    .slice(0, 8);
 }
 
 export function getAllSkinSlugs(): string[] {

@@ -211,7 +211,7 @@ async function main() {
       versionId,
       preview: `/catalog/skins/${slug}.webp`,
       downloadUrl,
-      featured: downloadCount >= 500,
+      featured: false,
       source: 'dreamskin',
       createdAt: zipManifest?.createdAt || '',
     };
