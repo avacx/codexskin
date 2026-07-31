@@ -25,18 +25,18 @@ mkdirSync(join(PROJECT_ROOT, 'src/data/generated'), { recursive: true });
 mkdirSync(THUMB_DIR, { recursive: true });
 
 function slugify(text) {
-  return (
-    text
-      .toString()
-      .normalize('NFKD')
-      .replace(/[̀-ͯ]/g, '')
-      .replace(/[^\p{L}\p{N}\s-]/gu, '')
-      .trim()
-      .replace(/[\s_]+/g, '-')
-      .replace(/-+/g, '-')
-      .toLowerCase()
-      .slice(0, 60) || 'untitled'
-  );
+  const ascii = text
+    .toString()
+    .normalize('NFKD')
+    .replace(/[̀-ͯ]/g, '')
+    .replace(/[^a-zA-Z0-9\s-]/g, '')
+    .trim()
+    .replace(/[\s_]+/g, '-')
+    .replace(/-+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .toLowerCase()
+    .slice(0, 60);
+  return ascii || 'theme';
 }
 
 function parseFileSize(str) {
