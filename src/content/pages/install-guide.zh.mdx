@@ -1,134 +1,134 @@
 export const meta = {
   title: '安装指南',
-  description: '如何安装 Codex 皮肤（主题）和桌面宠物——免费，无需注册。',
+  description: '如何安装 Codex 皮肤和桌面宠物——免费，无需注册。',
   updated_at: '2026-07-31',
 };
 
-## 第一部分：安装 Codex 皮肤
+## 安装 Codex 皮肤
 
-### 什么是 Codex Dream Skin？
+### 第 1 步：安装 Dream Skin
 
-Codex Dream Skin 是一个开源工具，为 Codex 桌面端添加精美背景主题。通过本机 CDP 注入实现——不修改任何官方二进制文件。
+Dream Skin 是一个免费的开源工具，用于给 Codex 桌面端应用主题。
 
-- **GitHub:** [Fei-Away/Codex-Dream-Skin](https://github.com/Fei-Away/Codex-Dream-Skin)
-- **许可证:** MIT
-- **支持平台:** macOS（Apple Silicon 和 Intel）及 Windows
+从 [GitHub Releases](https://github.com/Fei-Away/Codex-Dream-Skin/releases) 下载最新版本：
 
-### 安装 Dream Skin（推荐）
+- **macOS** — 下载 `.dmg`，打开后拖入应用程序文件夹
+- **Windows** — 下载 `.exe` 安装包，运行即可
 
-从 [GitHub Releases 页面](https://github.com/Fei-Away/Codex-Dream-Skin/releases) 下载最新版本：
+安装完成后，macOS 菜单栏或 Windows 系统托盘会出现 Dream Skin 图标。
 
-- **macOS：** 下载 `.dmg` 文件，打开后将 Dream Skin 拖入应用程序文件夹。
-- **Windows：** 下载 `.exe` 安装包并运行。
-
-安装完成后，macOS 菜单栏或 Windows 系统托盘会出现图标——点击即可管理主题。
-
-Dream Skin 还支持通过 `dreamskin://apply?...` 链接一键换肤——部分主题可直接从本站应用。
+> **第一次使用？** 请确保已安装并打开过一次官方 Codex 桌面应用。
 
 <details>
-<summary><strong>开发者安装（从源码）</strong></summary>
+<summary>开发者安装（从源码）</summary>
 
-#### macOS
+克隆 [仓库](https://github.com/Fei-Away/Codex-Dream-Skin)，然后：
 
-1. 克隆仓库
-2. 打开 `macos/` 文件夹
-3. 双击 `Install Codex Dream Skin.command`
-4. 工具安装到 `~/.codex/codex-dream-skin-studio/`
-
-命令行切换主题：
-
-```bash
-~/.codex/codex-dream-skin-studio/scripts/switch-theme-macos.sh \
-  --id preset-gothic-void-crusade
-```
-
-#### Windows
-
-1. 克隆仓库
-2. 打开 PowerShell 执行：
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\windows\scripts\install-dream-skin.ps1
-powershell -ExecutionPolicy Bypass -File .\windows\scripts\start-dream-skin.ps1
-```
+- **macOS：** 打开 `macos/`，双击 `Install Codex Dream Skin.command`
+- **Windows：** 运行 `powershell -ExecutionPolicy Bypass -File .\windows\scripts\install-dream-skin.ps1`
 
 </details>
 
-### 使用主题 ZIP 文件（来自 DreamSkin）
+### 第 2 步：挑选主题
 
-本站大多数主题是完整的 **DreamSkin 主题包**（ZIP 文件，包含清单、配色方案、CSS 和背景图）。
+浏览 [皮肤画廊](/skins)，选择你喜欢的主题。
 
-1. 从皮肤详情页下载主题 ZIP
-2. 打开 Dream Skin 菜单（macOS 菜单栏 / Windows 系统托盘）
-3. 选择 **「导入主题」** 并选择下载的 ZIP 文件
-4. 主题立即生效——颜色、背景和 UI 风格一起改变
+### 第 3 步：应用主题
 
-### 仅使用背景图片
+**方式 A — 一键换肤（推荐）**
 
-你也可以使用独立图片（JPEG/PNG，推荐 2560×1440）：
+在皮肤详情页点击 **「一键换肤」** 按钮，Dream Skin 会自动打开并应用该主题。
 
-1. 下载或准备你的图片
-2. 打开 Dream Skin → **「更换背景图」**
-3. 选择图片——它会作为背景覆盖层应用，保持默认配色
+需要 Dream Skin **v1.5.5 或更高版本**。应用会弹出确认对话框，验证主题完整性（SHA-256）后再应用。
+
+**方式 B — 导入主题 ZIP**
+
+1. 在皮肤详情页点击 **「下载 ZIP」**
+2. 打开 Dream Skin（菜单栏 / 系统托盘）
+3. 点击 **「导入主题…」** 并选择下载的 ZIP 文件
+4. 主题会出现在 **「已保存的主题」** 列表中
+5. 选择该主题并点击 **「应用」**
+
+> 注意：导入 ZIP 只会将主题加入你的主题库，不会自动替换当前主题。你需要手动选择并应用。
 
 ### 恢复原始外观
 
-随时点击菜单栏/系统托盘中的 **「恢复」** 即可回到默认 Codex 外观。
+打开 Dream Skin 菜单，点击 **「恢复」** 即可随时回到默认 Codex 外观。
+
+### 安全说明
+
+- Dream Skin 使用 Chrome DevTools Protocol (CDP)，仅绑定 `127.0.0.1`——无网络暴露
+- 不修改 `.app`、`app.asar` 或代码签名
+- 不改变 API Key 或模型供应商设置
+- 主题 ZIP 上限 32 MiB，CSS 经过安全验证，所有文件均经 SHA-256 校验
+- Codex 更新后，请先恢复再验证
 
 ---
 
-## 第二部分：安装 Codex 宠物
+## 安装 Codex 宠物
 
-### 什么是 Codex 宠物？
+### 第 1 步：复制安装命令
 
-Codex 宠物是在你写代码时陪伴在桌面上的动态小伙伴。它们会待机、挥手、跑动，还会对你的操作做出反应。本站所有宠物完全免费——无需注册或付费。
+在任意宠物详情页都可以找到现成的安装命令。或者使用以下模板：
 
-### macOS / Linux
-
-打开终端，粘贴：
+**macOS / Linux：**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- <pet-slug>
+curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- <pet-id>
 ```
 
-将 `<pet-slug>` 替换为宠物 ID（在每个宠物详情页上都能找到），例如：
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- firefly--lingxiaotian
-```
-
-### Windows
-
-打开 PowerShell，粘贴：
+**Windows (PowerShell)：**
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -Command "iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet <pet-slug>"
+powershell -NoProfile -ExecutionPolicy Bypass -Command "iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet <pet-id>"
 ```
 
-### 更换或移除宠物
+将 `<pet-id>` 替换为宠物 ID，例如 `firefly--lingxiaotian`。
 
-要更换宠物，只需用不同的 slug 再次运行安装命令——它会替换当前宠物。
+### 第 2 步：运行命令
 
-要移除特定宠物，删除对应目录：
-- **macOS/Linux：** `~/.codex/pets/<pet-slug>/`
-- **Windows：** `%USERPROFILE%\.codex\pets\<pet-slug>\`
+打开终端（Windows 用 PowerShell），粘贴命令，按回车。
 
-例如，移除 firefly 宠物：
-- **macOS/Linux：** `rm -rf ~/.codex/pets/firefly--lingxiaotian/`
-- **Windows：** `rmdir /s /q %USERPROFILE%\.codex\pets\firefly--lingxiaotian\`
+脚本会下载两个文件到 `~/.codex/pets/<pet-id>/`（Windows 为 `%USERPROFILE%\.codex\pets\<pet-id>\`）：
+
+- `pet.json` — 元数据
+- `spritesheet.webp` — 动画帧
+
+仅此而已。不会修改 Codex 应用、你的配置或任何其他文件。
+
+### 第 3 步：激活宠物
+
+1. **完全退出并重新打开** Codex 桌面应用
+2. 进入 **Settings → Pets**
+3. 找到刚才安装的宠物
+4. 选择并启用
+
+> 安装命令只是把文件放到磁盘上。Codex 通过扫描 pets 目录来发现新宠物，所以需要重启。
+
+### 多只宠物共存
+
+你可以安装任意数量的宠物——每只都有独立的文件夹。安装新宠物 **不会** 删除已有的宠物。在 Settings → Pets 中随时切换。
+
+### 移除宠物
+
+删除该宠物对应的文件夹：
+
+- **macOS/Linux：** `rm -rf ~/.codex/pets/<pet-id>/`
+- **Windows：** `Remove-Item -Recurse -Force "$env:USERPROFILE\.codex\pets\<pet-id>"`
+
+然后重启 Codex。**不要** 删除整个 `~/.codex/pets/` 目录——那会移除你所有的宠物。
+
+### 隐私说明
+
+安装脚本在成功安装后会发送一次匿名安装计数请求到宠物注册表。不收集任何个人数据。如需关闭：
+
+```bash
+AWESOME_CODEX_PET_NO_STATS=1 curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- <pet-id>
+```
 
 ### v1 与 v2 的区别
 
-- **v1** 宠物有标准动画集（待机、行走、挥手等）
-- **v2** 宠物有扩展动画集，包含更多状态和更流畅的过渡
+- **v1** — 标准动画集（待机、行走、挥手）
+- **v2** — 扩展动画集，包含更多状态和更流畅的过渡
 
-两个版本安装方式完全相同——v2 只是动画帧更多。你不需要做任何特殊操作。
-
----
-
-## 安全说明
-
-- CDP 仅绑定 `127.0.0.1`——无网络暴露
-- 不修改 `.app`、`app.asar` 或代码签名
-- 不会改变 API Key 或模型供应商设置
-- Codex 更新后请先恢复再验证
+两个版本安装和激活方式完全相同，v2 只是动画帧更多。

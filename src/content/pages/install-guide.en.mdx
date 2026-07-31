@@ -1,134 +1,134 @@
 export const meta = {
   title: 'Install Guide',
-  description: 'How to install Codex skins (themes) and desktop pets — free, no account required.',
+  description: 'How to install Codex skins and desktop pets — free, no account required.',
   updated_at: '2026-07-31',
 };
 
-## Part 1: Installing Codex Skins
+## Installing Codex Skins
 
-### What is Codex Dream Skin?
+### Step 1: Install Dream Skin
 
-Codex Dream Skin is an open-source tool that adds beautiful background themes to the Codex desktop app. It works via local CDP injection — no official binaries are modified.
+Dream Skin is a free, open-source tool that applies themes to the Codex desktop app.
 
-- **GitHub:** [Fei-Away/Codex-Dream-Skin](https://github.com/Fei-Away/Codex-Dream-Skin)
-- **License:** MIT
-- **Platforms:** macOS (Apple Silicon & Intel) and Windows
+Download the latest version from [GitHub Releases](https://github.com/Fei-Away/Codex-Dream-Skin/releases):
 
-### Install Dream Skin (Recommended)
+- **macOS** — download the `.dmg`, open it, drag to Applications
+- **Windows** — download the `.exe` installer, run it
 
-Download the latest release from the [GitHub Releases page](https://github.com/Fei-Away/Codex-Dream-Skin/releases):
+After installation, a menu bar icon (macOS) or system tray icon (Windows) appears.
 
-- **macOS:** Download the `.dmg` file, open it, and drag Dream Skin to Applications.
-- **Windows:** Download the `.exe` installer and run it.
-
-Once installed, a menu bar icon (macOS) or system tray icon (Windows) appears — click it to manage themes.
-
-Dream Skin also supports one-click theme apply via `dreamskin://apply?...` links — when available, you can apply themes directly from this site.
+> **First time?** Make sure you've installed and opened the official Codex desktop app at least once before using Dream Skin.
 
 <details>
-<summary><strong>Developer Install (from source)</strong></summary>
+<summary>Developer install (from source)</summary>
 
-#### macOS
+Clone the [repository](https://github.com/Fei-Away/Codex-Dream-Skin), then:
 
-1. Clone the repository
-2. Open the `macos/` folder
-3. Double-click `Install Codex Dream Skin.command`
-4. The tool installs to `~/.codex/codex-dream-skin-studio/`
-
-Switch theme via command line:
-
-```bash
-~/.codex/codex-dream-skin-studio/scripts/switch-theme-macos.sh \
-  --id preset-gothic-void-crusade
-```
-
-#### Windows
-
-1. Clone the repository
-2. Open PowerShell and run:
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\windows\scripts\install-dream-skin.ps1
-powershell -ExecutionPolicy Bypass -File .\windows\scripts\start-dream-skin.ps1
-```
+- **macOS:** open `macos/`, double-click `Install Codex Dream Skin.command`
+- **Windows:** run `powershell -ExecutionPolicy Bypass -File .\windows\scripts\install-dream-skin.ps1`
 
 </details>
 
-### Using a Theme ZIP (from DreamSkin)
+### Step 2: Get a theme
 
-Most themes on this site are complete **DreamSkin theme packages** (ZIP files containing a manifest, color scheme, CSS, and background image).
+Browse the [Skin Gallery](/skins) and pick a theme you like.
 
-1. Download the theme ZIP from the skin detail page
-2. Open the Dream Skin menu (menu bar on macOS, system tray on Windows)
-3. Choose **"Import Theme"** and select the downloaded ZIP
-4. The theme applies immediately — colors, background, and UI accents all change together
+### Step 3: Apply the theme
 
-### Using a Background Image Only
+**Option A — One-click apply (recommended)**
 
-You can also use a standalone image (JPEG/PNG, recommended 2560×1440):
+On the skin detail page, click the **"One-Click Apply"** button. This opens Dream Skin and applies the theme automatically.
 
-1. Download or prepare your image
-2. Open Dream Skin → **"Change Background"**
-3. Select the image — it applies as a background overlay while keeping default colors
+Requires Dream Skin **v1.5.5 or newer**. The app will show a confirmation dialog, verify the theme's integrity (SHA-256), and then apply it.
 
-### Restore Original Appearance
+**Option B — Import theme ZIP**
 
-Click **"Restore"** in the menu bar / system tray at any time to return to the default Codex look.
+1. Click **"Download ZIP"** on the skin detail page
+2. Open Dream Skin from the menu bar / system tray
+3. Click **"Import Theme…"** and select the downloaded ZIP
+4. The theme appears in your **Saved Themes** list
+5. Select it and click **Apply**
+
+> Note: importing a ZIP adds it to your theme library — it does not auto-apply. You need to select and apply it manually.
+
+### Restore original look
+
+Open the Dream Skin menu and click **"Restore"** at any time to return to the default Codex appearance.
+
+### Safety
+
+- Dream Skin uses Chrome DevTools Protocol (CDP) bound to `127.0.0.1` only — no network exposure
+- Does not modify `.app`, `app.asar`, or code signatures
+- Does not change your API keys or model provider settings
+- Theme ZIPs are capped at 32 MiB, CSS is validated, all files are SHA-256 checked
+- After a Codex update, restore first, then verify
 
 ---
 
-## Part 2: Installing Codex Pets
+## Installing Codex Pets
 
-### What are Codex Pets?
+### Step 1: Copy the install command
 
-Codex Pets are animated desktop companions that live on your screen while you code. They idle, wave, run around, and react to your activity. All pets on this site are free — no registration or payment needed.
+On any pet's detail page, you'll find a ready-to-paste install command. Or use these templates:
 
-### macOS / Linux
-
-Open your terminal and paste:
+**macOS / Linux:**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- <pet-slug>
+curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- <pet-id>
 ```
 
-Replace `<pet-slug>` with the pet's ID (shown on each pet's detail page), for example:
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- firefly--lingxiaotian
-```
-
-### Windows
-
-Open PowerShell and paste:
+**Windows (PowerShell):**
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -Command "iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet <pet-slug>"
+powershell -NoProfile -ExecutionPolicy Bypass -Command "iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet <pet-id>"
 ```
 
-### Switching or Removing a Pet
+Replace `<pet-id>` with the pet's slug, e.g. `firefly--lingxiaotian`.
 
-To switch pets, simply run the install command with a different slug — it replaces the current pet.
+### Step 2: Run it
 
-To remove a specific pet, delete its directory:
-- **macOS/Linux:** `~/.codex/pets/<pet-slug>/`
-- **Windows:** `%USERPROFILE%\.codex\pets\<pet-slug>\`
+Open your terminal (or PowerShell on Windows), paste the command, and press Enter.
 
-For example, to remove the firefly pet:
-- **macOS/Linux:** `rm -rf ~/.codex/pets/firefly--lingxiaotian/`
-- **Windows:** `rmdir /s /q %USERPROFILE%\.codex\pets\firefly--lingxiaotian\`
+The script downloads two files into `~/.codex/pets/<pet-id>/` (or `%USERPROFILE%\.codex\pets\<pet-id>\` on Windows):
 
-### v1 vs v2 Pets
+- `pet.json` — metadata
+- `spritesheet.webp` — animation frames
 
-- **v1** pets have a standard animation set (idle, walk, wave, etc.)
-- **v2** pets have an expanded animation set with additional states and smoother transitions
+That's all it does. It does not modify the Codex app, your config, or any other files.
 
-Both versions work the same way — v2 simply has more animation frames. You don't need to do anything different to install them.
+### Step 3: Activate the pet
 
----
+1. **Quit and reopen** the Codex desktop app
+2. Go to **Settings → Pets**
+3. Find the pet you just installed
+4. Select and enable it
 
-## Safety Notes
+> The install command only places files on disk. Codex discovers new pets by scanning the pets directory, so you need to restart it.
 
-- CDP binds to `127.0.0.1` only — no network exposure
-- No modification to `.app`, `app.asar`, or code signatures
-- Does not change API keys or model provider settings
-- Always verify after a Codex update; restore first if needed
+### Multiple pets
+
+You can install as many pets as you like — each one lives in its own folder. Installing a new pet **does not** remove existing ones. Switch between them in Settings → Pets.
+
+### Removing a pet
+
+Delete the specific pet's folder:
+
+- **macOS/Linux:** `rm -rf ~/.codex/pets/<pet-id>/`
+- **Windows:** `Remove-Item -Recurse -Force "$env:USERPROFILE\.codex\pets\<pet-id>"`
+
+Then restart Codex. Do **not** delete the entire `~/.codex/pets/` directory — that would remove all your pets.
+
+### Privacy note
+
+The install script sends a single anonymous install-count ping to the pet registry after a successful install. No personal data is collected. To opt out:
+
+```bash
+AWESOME_CODEX_PET_NO_STATS=1 curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- <pet-id>
+```
+
+### v1 vs v2 pets
+
+- **v1** — standard animation set (idle, walk, wave)
+- **v2** — expanded animations with more states and smoother transitions
+
+Both install and activate the same way. v2 just has more animation frames.
