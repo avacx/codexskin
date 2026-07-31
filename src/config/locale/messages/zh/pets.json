@@ -1,0 +1,29 @@
+{
+  "title": "Codex 桌面宠物",
+  "description": "免费的 Codex 动态桌面宠物，无需注册，无需付费。",
+  "subtitle": "免费 Codex 宠物 — 无需注册，无需付费。",
+  "search_placeholder": "搜索宠物名称或作者...",
+  "all": "全部",
+  "no_results": "没有找到匹配的宠物。",
+  "results": "个宠物",
+  "sort_name": "名称",
+  "sort_category": "分类",
+  "back_to_pets": "返回宠物列表",
+  "author": "作者",
+  "category": "分类",
+  "collections": "合集",
+  "license": "许可证",
+  "sprite_version": "精灵图版本",
+  "install_title": "安装此宠物",
+  "full_guide": "完整安装指南",
+  "related": "你可能还喜欢",
+  "action": {
+    "idle": "待机",
+    "waving": "挥手",
+    "running": "奔跑",
+    "waiting": "等待",
+    "review": "审阅"
+  },
+  "featured_title": "热门宠物",
+  "featured_desc": "免费的 Codex 动态桌面伙伴。"
+}

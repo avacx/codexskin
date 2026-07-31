@@ -1,0 +1,29 @@
+{
+  "title": "Codex Pet Gallery",
+  "description": "Free animated desktop pets for the Codex app. No account, no payment.",
+  "subtitle": "Free Codex Pets — no account, no payment.",
+  "search_placeholder": "Search pets by name or author...",
+  "all": "All",
+  "no_results": "No pets found matching your filters.",
+  "results": "pets",
+  "sort_name": "Name",
+  "sort_category": "Category",
+  "back_to_pets": "Back to pets",
+  "author": "Author",
+  "category": "Category",
+  "collections": "Collections",
+  "license": "License",
+  "sprite_version": "Sprite version",
+  "install_title": "Install this pet",
+  "full_guide": "Full install guide",
+  "related": "You might also like",
+  "action": {
+    "idle": "Idle",
+    "waving": "Waving",
+    "running": "Running",
+    "waiting": "Waiting",
+    "review": "Review"
+  },
+  "featured_title": "Popular Pets",
+  "featured_desc": "Free animated desktop companions for Codex."
+}

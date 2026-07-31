@@ -18,6 +18,9 @@
     "db:studio": "tsx scripts/with-env.ts drizzle-kit studio --config=drizzle.config.ts",
     "rbac:init": "tsx scripts/with-env.ts tsx scripts/init-rbac.ts",
     "rbac:assign": "tsx scripts/with-env.ts tsx scripts/assign-role.ts",
+    "catalog:import:skins": "node scripts/import-dreamskin-catalog.mjs",
+    "catalog:import:pets": "node scripts/import-codexpet-catalog.mjs",
+    "catalog:import": "pnpm catalog:import:skins && pnpm catalog:import:pets",
     "prepare": "husky"
   },
   "dependencies": {
@@ -74,12 +77,14 @@
     "@types/node": "^22.0.0",
     "@types/react": "^19.1.0",
     "@types/react-dom": "^19.1.0",
+    "@types/sharp": "^0.32.0",
     "@types/turndown": "^5.0.6",
     "drizzle-kit": "^0.31.4",
     "husky": "^9.1.7",
     "lint-staged": "^17.0.7",
     "prettier": "^3.8.4",
     "prettier-plugin-tailwindcss": "^0.8.0",
+    "sharp": "^0.35.3",
     "tailwindcss": "^4.1.0",
     "tsx": "^4.21.0",
     "typescript": "^5.9.0"

@@ -12,6 +12,15 @@ const nextConfig: NextConfig = {
   output: process.env.DOCKER ? 'standalone' : undefined,
   reactStrictMode: false,
   pageExtensions: ['ts', 'tsx', 'md', 'mdx'],
+  images: {
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 'codexpet.top',
+        pathname: '/assets/previews/**',
+      },
+    ],
+  },
 };
 
 export default withNextIntl(withMDX(nextConfig));

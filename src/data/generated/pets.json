@@ -1,0 +1,3412 @@
+[
+  {
+    "slug": "zero-two--mingqingmozhao",
+    "name": "02",
+    "localizedNames": {
+      "en": "Zero Two",
+      "zh": "02"
+    },
+    "description": "",
+    "author": "mingqingmozhao",
+    "authorHandle": "mingqingmozhao",
+    "authorUrl": "",
+    "category": "Anime Characters",
+    "collections": [
+      "darling-in-the-franxx"
+    ],
+    "license": "Source author terms; personal non-commercial use only",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/zero-two--mingqingmozhao.webp",
+    "sourceUrl": "https://codexpet.top/pets/zero-two--mingqingmozhao",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- zero-two--mingqingmozhao",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet zero-two--mingqingmozhao\""
+  },
+  {
+    "slug": "yae-miko--legeling",
+    "name": "八重神子",
+    "localizedNames": {
+      "en": "Yae Miko",
+      "zh": "八重神子"
+    },
+    "description": "An original non-commercial chibi pixel-art interpretation inspired by Yae Miko. The public character reference was used only to preserve recognizable traits; the source artwork, logos, and text were not reproduced.",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Game Characters",
+    "collections": [
+      "genshin-impact"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/yae-miko--legeling.webp",
+    "sourceUrl": "https://codexpet.top/pets/yae-miko--legeling",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- yae-miko--legeling",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet yae-miko--legeling\""
+  },
+  {
+    "slug": "happynailong--aquaxyy",
+    "name": "大笑奶龙",
+    "localizedNames": {},
+    "description": "A belly-laughing yellow milk frog pet with a round cream belly and green eyes.",
+    "author": "Aquaxyy",
+    "authorHandle": "aquaxyy",
+    "authorUrl": "",
+    "category": "Mascots",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/happynailong--aquaxyy.webp",
+    "sourceUrl": "https://codexpet.top/pets/happynailong--aquaxyy",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- happynailong--aquaxyy",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet happynailong--aquaxyy\""
+  },
+  {
+    "slug": "dai-dai-nai-you--1wphantom",
+    "name": "呆呆奶油",
+    "localizedNames": {},
+    "description": "一对安静聪明、专注协作的像素猫：圆润蓝猫围着数据流短围巾，略瘦白橙猫戴着危险预警灯。",
+    "author": "1wphantom",
+    "authorHandle": "1wphantom",
+    "authorUrl": "",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/dai-dai-nai-you--1wphantom.webp",
+    "sourceUrl": "https://codexpet.top/pets/dai-dai-nai-you--1wphantom",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- dai-dai-nai-you--1wphantom",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet dai-dai-nai-you--1wphantom\""
+  },
+  {
+    "slug": "duodong--froggie",
+    "name": "多栋",
+    "localizedNames": {},
+    "description": "多栋，一只疯疯癫癫、会使坏但可爱的比格犬桌面宠物。.",
+    "author": "froggie",
+    "authorHandle": "froggie",
+    "authorUrl": "",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/duodong--froggie.webp",
+    "sourceUrl": "https://codexpet.top/pets/duodong--froggie",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- duodong--froggie",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet duodong--froggie\""
+  },
+  {
+    "slug": "feibi--vanfff",
+    "name": "菲比",
+    "localizedNames": {},
+    "description": "A tiny blonde chibi companion with a white wide hat, purple eyes, blue hair clip, blue neck ribbon, and a slightly smug sticker-expression personality.",
+    "author": "vanfff",
+    "authorHandle": "vanfff",
+    "authorUrl": "",
+    "category": "Original Characters",
+    "collections": [],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/feibi--vanfff.webp",
+    "sourceUrl": "https://codexpet.top/pets/feibi--vanfff",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- feibi--vanfff",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet feibi--vanfff\""
+  },
+  {
+    "slug": "fengge--qzl1-stack",
+    "name": "峰哥",
+    "localizedNames": {},
+    "description": "A pixel-art human avatar based on a private blessing video, cheerfully spinning a pink pinwheel through Codex task states.",
+    "author": "qzl1-stack",
+    "authorHandle": "qzl1-stack",
+    "authorUrl": "https://github.com/qzl1-stack",
+    "category": "Human Avatars",
+    "collections": [],
+    "license": "Personal and repository use only; non-commercial use only. Commercial use is prohibited.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/fengge--qzl1-stack.webp",
+    "sourceUrl": "https://codexpet.top/pets/fengge--qzl1-stack",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- fengge--qzl1-stack",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet fengge--qzl1-stack\""
+  },
+  {
+    "slug": "giyu-tomioka--wangfan002",
+    "name": "富冈义勇 Q版 丰富动作",
+    "localizedNames": {
+      "en": "Giyu Tomioka",
+      "zh": "富冈义勇"
+    },
+    "description": "",
+    "author": "wangfan002",
+    "authorHandle": "wangfan002",
+    "authorUrl": "",
+    "category": "Anime Characters",
+    "collections": [
+      "demon-slayer"
+    ],
+    "license": "Source author terms; personal non-commercial use only",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/giyu-tomioka--wangfan002.webp",
+    "sourceUrl": "https://codexpet.top/pets/giyu-tomioka--wangfan002",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- giyu-tomioka--wangfan002",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet giyu-tomioka--wangfan002\""
+  },
+  {
+    "slug": "gudong--rank",
+    "name": "咕咚",
+    "localizedNames": {},
+    "description": "An original crown-wearing rabbit king with a leafy forelock, burgundy cape, and playful oversized eyes.",
+    "author": "Rank",
+    "authorHandle": "Rank",
+    "authorUrl": "",
+    "category": "Original Characters",
+    "collections": [],
+    "license": "CC BY 4.0",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/gudong--rank.webp",
+    "sourceUrl": "https://codexpet.top/pets/gudong--rank",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- gudong--rank",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet gudong--rank\""
+  },
+  {
+    "slug": "guga--circus",
+    "name": "咕嘎",
+    "localizedNames": {},
+    "description": "A rounder and cuter chibi penguin hoodie girl pet with a softer face and friendlier proportions.",
+    "author": "CIRCUS",
+    "authorHandle": "circus",
+    "authorUrl": "",
+    "category": "Human Avatars",
+    "collections": [],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/guga--circus.webp",
+    "sourceUrl": "https://codexpet.top/pets/guga--circus",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- guga--circus",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet guga--circus\""
+  },
+  {
+    "slug": "hance-woniu--korn",
+    "name": "旱厕蜗牛",
+    "localizedNames": {},
+    "description": "一个憨憨微笑、嘴角挂着蓝色口水的白色圆头网络梗宠物。",
+    "author": "korn",
+    "authorHandle": "",
+    "authorUrl": "",
+    "category": "Memes",
+    "collections": [],
+    "license": "CC BY-NC 4.0 (korn's original three-view artwork and this Codex pet adaptation only; no claim over third-party meme materials)",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/hance-woniu--korn.webp",
+    "sourceUrl": "https://codexpet.top/pets/hance-woniu--korn",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- hance-woniu--korn",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet hance-woniu--korn\""
+  },
+  {
+    "slug": "shinobu-kocho--wangfan002",
+    "name": "蝴蝶忍 Q版 华丽动作",
+    "localizedNames": {
+      "en": "Shinobu Kocho",
+      "zh": "蝴蝶忍"
+    },
+    "description": "",
+    "author": "wangfan002",
+    "authorHandle": "wangfan002",
+    "authorUrl": "",
+    "category": "Anime Characters",
+    "collections": [
+      "demon-slayer"
+    ],
+    "license": "Source author terms; personal non-commercial use only",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/shinobu-kocho--wangfan002.webp",
+    "sourceUrl": "https://codexpet.top/pets/shinobu-kocho--wangfan002",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- shinobu-kocho--wangfan002",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet shinobu-kocho--wangfan002\""
+  },
+  {
+    "slug": "youmu--ai-generated",
+    "name": "魂魄妖梦",
+    "localizedNames": {},
+    "description": "基于用户提供的 Gemini AI 生成参考图制作的魂魄妖梦 Codex 宠物；保留银发、绿色制服、佩刀与半灵特征，仅限非商业使用。",
+    "author": "AI 生成（Gemini）",
+    "authorHandle": "",
+    "authorUrl": "",
+    "category": "Game Characters",
+    "collections": [
+      "touhou-project"
+    ],
+    "license": "Non-commercial use only. AI-generated with Gemini; the submitter confirms the right to include this asset in the repository.",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/youmu--ai-generated.webp",
+    "sourceUrl": "https://codexpet.top/pets/youmu--ai-generated",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- youmu--ai-generated",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet youmu--ai-generated\""
+  },
+  {
+    "slug": "wucanrou--ch",
+    "name": "金渐层（午餐肉）",
+    "localizedNames": {},
+    "description": "一只圆脸绿眼、粉鼻、金灰渐层短毛、体态敦实且尾尖较深的猫咪 Codex 宠物。",
+    "author": "ch",
+    "authorHandle": "huanchu0213-ui",
+    "authorUrl": "https://github.com/huanchu0213-ui",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "Non-commercial use only.",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/wucanrou--ch.webp",
+    "sourceUrl": "https://codexpet.top/pets/wucanrou--ch",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- wucanrou--ch",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet wucanrou--ch\""
+  },
+  {
+    "slug": "koukou-penguin--hoody",
+    "name": "扣扣企鹅",
+    "localizedNames": {},
+    "description": "一只戴着红围巾、会眨眼的圆滚滚黑白企鹅伙伴。",
+    "author": "hoody",
+    "authorHandle": "hoody",
+    "authorUrl": "",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "CC BY-NC 4.0. Original asset created by hoody; no third-party source asset.",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/koukou-penguin--hoody.webp",
+    "sourceUrl": "https://codexpet.top/pets/koukou-penguin--hoody",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- koukou-penguin--hoody",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet koukou-penguin--hoody\""
+  },
+  {
+    "slug": "maodie--octane0411",
+    "name": "耄耋",
+    "localizedNames": {},
+    "description": "一只圆头飞机耳、粉鼻眯眼，凶萌又倔强的橘白猫。",
+    "author": "Octane0411",
+    "authorHandle": "Octane0411",
+    "authorUrl": "https://github.com/Octane0411",
+    "category": "Memes",
+    "collections": [],
+    "license": "CC BY 4.0",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/maodie--octane0411.webp",
+    "sourceUrl": "https://codexpet.top/pets/maodie--octane0411",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- maodie--octane0411",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet maodie--octane0411\""
+  },
+  {
+    "slug": "nezuko-kamado--wangfan002",
+    "name": "祢豆子 Q版 丰富动作",
+    "localizedNames": {
+      "en": "Nezuko Kamado",
+      "zh": "灶门祢豆子"
+    },
+    "description": "",
+    "author": "wangfan002",
+    "authorHandle": "wangfan002",
+    "authorUrl": "",
+    "category": "Anime Characters",
+    "collections": [
+      "demon-slayer"
+    ],
+    "license": "Source author terms; personal non-commercial use only",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/nezuko-kamado--wangfan002.webp",
+    "sourceUrl": "https://codexpet.top/pets/nezuko-kamado--wangfan002",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- nezuko-kamado--wangfan002",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet nezuko-kamado--wangfan002\""
+  },
+  {
+    "slug": "naiwa--sandytruant",
+    "name": "奶蛙",
+    "localizedNames": {},
+    "description": "A yellow pear-shaped pixel companion that laughs when hovered.",
+    "author": "Yitian Sun",
+    "authorHandle": "sandytruant",
+    "authorUrl": "https://github.com/sandytruant",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "MIT License",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/naiwa--sandytruant.webp",
+    "sourceUrl": "https://codexpet.top/pets/naiwa--sandytruant",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- naiwa--sandytruant",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet naiwa--sandytruant\""
+  },
+  {
+    "slug": "nangong-wan--bpup",
+    "name": "南宫婉",
+    "localizedNames": {
+      "en": "Nangong Wan",
+      "zh": "南宫婉"
+    },
+    "description": "独立 AI 生成的《凡人修仙传》动画版南宫婉像素 Q 版社区再创作：飞遁动作不采用地面跑步，左右飞遁逐帧严格镜像且双腿保持收拢；含修炼、突破与朱雀环施法，仅限非商业使用。",
+    "author": "Slpuer",
+    "authorHandle": "bpup",
+    "authorUrl": "https://github.com/bpup",
+    "category": "Anime Characters",
+    "collections": [],
+    "license": "Non-commercial use only. Independently AI-generated community fan art of Nangong Wan inspired by the animated A Record of a Mortal's Journey to Immortality; the submitter confirms permission to include this asset in this repository.",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/nangong-wan--bpup.webp",
+    "sourceUrl": "https://codexpet.top/pets/nangong-wan--bpup",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- nangong-wan--bpup",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet nangong-wan--bpup\""
+  },
+  {
+    "slug": "niumou--jarvis-2",
+    "name": "牛哞",
+    "localizedNames": {},
+    "description": "一只外表严肃、内心憨厚的黑白奶牛宠物，擅长思考、托腮、坐卧和打招呼。",
+    "author": "Jarvis",
+    "authorHandle": "jarvis-2",
+    "authorUrl": "",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/niumou--jarvis-2.webp",
+    "sourceUrl": "https://codexpet.top/pets/niumou--jarvis-2",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- niumou--jarvis-2",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet niumou--jarvis-2\""
+  },
+  {
+    "slug": "dnf-female-ammo--qunboo",
+    "name": "女弹药Q",
+    "localizedNames": {},
+    "description": "",
+    "author": "QunBoo",
+    "authorHandle": "QunBoo",
+    "authorUrl": "https://github.com/QunBoo",
+    "category": "Game Characters",
+    "collections": [
+      "dungeon-fighter-online"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/dnf-female-ammo--qunboo.webp",
+    "sourceUrl": "https://codexpet.top/pets/dnf-female-ammo--qunboo",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- dnf-female-ammo--qunboo",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet dnf-female-ammo--qunboo\""
+  },
+  {
+    "slug": "zenitsu-agatsuma--wangfan002",
+    "name": "善逸 Q版 丰富动作",
+    "localizedNames": {
+      "en": "Zenitsu Agatsuma",
+      "zh": "我妻善逸"
+    },
+    "description": "",
+    "author": "wangfan002",
+    "authorHandle": "wangfan002",
+    "authorUrl": "",
+    "category": "Anime Characters",
+    "collections": [
+      "demon-slayer"
+    ],
+    "license": "Source author terms; personal non-commercial use only",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/zenitsu-agatsuma--wangfan002.webp",
+    "sourceUrl": "https://codexpet.top/pets/zenitsu-agatsuma--wangfan002",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- zenitsu-agatsuma--wangfan002",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet zenitsu-agatsuma--wangfan002\""
+  },
+  {
+    "slug": "muichiro-tokito--wangfan002",
+    "name": "时透无一郎 Q版 空灵动作",
+    "localizedNames": {
+      "en": "Muichiro Tokito",
+      "zh": "时透无一郎"
+    },
+    "description": "",
+    "author": "wangfan002",
+    "authorHandle": "wangfan002",
+    "authorUrl": "",
+    "category": "Anime Characters",
+    "collections": [
+      "demon-slayer"
+    ],
+    "license": "Source author terms; personal non-commercial use only",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/muichiro-tokito--wangfan002.webp",
+    "sourceUrl": "https://codexpet.top/pets/muichiro-tokito--wangfan002",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- muichiro-tokito--wangfan002",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet muichiro-tokito--wangfan002\""
+  },
+  {
+    "slug": "capybara-lulu--jiushu",
+    "name": "水豚噜噜",
+    "localizedNames": {},
+    "description": "水豚噜噜是一只戴着绿帽子的橙色小水豚，圆滚滚、软乎乎，喜欢陪你工作、思考和发呆。它会挥手、跳跃、等待，也会认真“干活”，是你桌面上可爱又治愈的Codex小伙伴。",
+    "author": "jiushu",
+    "authorHandle": "jiushu",
+    "authorUrl": "",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/capybara-lulu--jiushu.webp",
+    "sourceUrl": "https://codexpet.top/pets/capybara-lulu--jiushu",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- capybara-lulu--jiushu",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet capybara-lulu--jiushu\""
+  },
+  {
+    "slug": "tanjiro-kamado--wangfan002",
+    "name": "炭治郎 Q版 丰富动作",
+    "localizedNames": {
+      "en": "Tanjiro Kamado",
+      "zh": "灶门炭治郎"
+    },
+    "description": "",
+    "author": "wangfan002",
+    "authorHandle": "wangfan002",
+    "authorUrl": "",
+    "category": "Anime Characters",
+    "collections": [
+      "demon-slayer"
+    ],
+    "license": "Source author terms; personal non-commercial use only",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/tanjiro-kamado--wangfan002.webp",
+    "sourceUrl": "https://codexpet.top/pets/tanjiro-kamado--wangfan002",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- tanjiro-kamado--wangfan002",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet tanjiro-kamado--wangfan002\""
+  },
+  {
+    "slug": "tuantuan--jbbom",
+    "name": "团团",
+    "localizedNames": {},
+    "description": "A soft, friendly orange-and-white shorthair kitten for Codex.",
+    "author": "JbBom",
+    "authorHandle": "JbBom",
+    "authorUrl": "https://github.com/JbBom",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "MIT License",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/tuantuan--jbbom.webp",
+    "sourceUrl": "https://codexpet.top/pets/tuantuan--jbbom",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- tuantuan--jbbom",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet tuantuan--jbbom\""
+  },
+  {
+    "slug": "usachi--jack",
+    "name": "乌萨奇",
+    "localizedNames": {},
+    "description": "一只可爱、活泼、会发出奇怪叫声的兔子。",
+    "author": "jack",
+    "authorHandle": "jack",
+    "authorUrl": "",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/usachi--jack.webp",
+    "sourceUrl": "https://codexpet.top/pets/usachi--jack",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- usachi--jack",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet usachi--jack\""
+  },
+  {
+    "slug": "xiaoba-cat--jack",
+    "name": "小八猫",
+    "localizedNames": {},
+    "description": "一只有德、有趣又会说话的可爱猫咪。A cute, talkative cat with a kind and virtuous heart.",
+    "author": "jack",
+    "authorHandle": "jack",
+    "authorUrl": "",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/xiaoba-cat--jack.webp",
+    "sourceUrl": "https://codexpet.top/pets/xiaoba-cat--jack",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- xiaoba-cat--jack",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet xiaoba-cat--jack\""
+  },
+  {
+    "slug": "xiaomai--brian-3",
+    "name": "小麦 XiaoMai",
+    "localizedNames": {},
+    "description": "小麦（XiaoMai），一只绿眼睛、粉鼻子、狸花纹、白脸白胸和白袜子的家猫；不工作时会蜷着睡觉。",
+    "author": "Brian",
+    "authorHandle": "brian-3",
+    "authorUrl": "",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/xiaomai--brian-3.webp",
+    "sourceUrl": "https://codexpet.top/pets/xiaomai--brian-3",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- xiaomai--brian-3",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet xiaomai--brian-3\""
+  },
+  {
+    "slug": "new-covenant-exusiai--chenxin-dlut",
+    "name": "新约能天使",
+    "localizedNames": {
+      "en": "Exusiai the New Covenant",
+      "zh": "新约能天使"
+    },
+    "description": "",
+    "author": "Xin Chen",
+    "authorHandle": "chenxin-dlut",
+    "authorUrl": "https://github.com/chenxin-dlut",
+    "category": "Game Characters",
+    "collections": [
+      "arknights"
+    ],
+    "license": "Personal non-commercial fan use",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/new-covenant-exusiai--chenxin-dlut.webp",
+    "sourceUrl": "https://codexpet.top/pets/new-covenant-exusiai--chenxin-dlut",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- new-covenant-exusiai--chenxin-dlut",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet new-covenant-exusiai--chenxin-dlut\""
+  },
+  {
+    "slug": "regulus-star-antimony--chenxin-dlut",
+    "name": "星锑",
+    "localizedNames": {
+      "en": "Regulus",
+      "zh": "星锑"
+    },
+    "description": "",
+    "author": "Xin Chen",
+    "authorHandle": "chenxin-dlut",
+    "authorUrl": "https://github.com/chenxin-dlut",
+    "category": "Game Characters",
+    "collections": [
+      "reverse-1999"
+    ],
+    "license": "Personal non-commercial fan use",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/regulus-star-antimony--chenxin-dlut.webp",
+    "sourceUrl": "https://codexpet.top/pets/regulus-star-antimony--chenxin-dlut",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- regulus-star-antimony--chenxin-dlut",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet regulus-star-antimony--chenxin-dlut\""
+  },
+  {
+    "slug": "inosuke-hashibira--wangfan002",
+    "name": "伊之助 Q版 丰富动作",
+    "localizedNames": {
+      "en": "Inosuke Hashibira",
+      "zh": "嘴平伊之助"
+    },
+    "description": "",
+    "author": "wangfan002",
+    "authorHandle": "wangfan002",
+    "authorUrl": "",
+    "category": "Anime Characters",
+    "collections": [
+      "demon-slayer"
+    ],
+    "license": "Source author terms; personal non-commercial use only",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/inosuke-hashibira--wangfan002.webp",
+    "sourceUrl": "https://codexpet.top/pets/inosuke-hashibira--wangfan002",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- inosuke-hashibira--wangfan002",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet inosuke-hashibira--wangfan002\""
+  },
+  {
+    "slug": "twilight-sparkle--wuye3790",
+    "name": "紫悦",
+    "localizedNames": {},
+    "description": "A V2 pixel-art Twilight Sparkle alicorn pet with nine standard animation states and 16 look directions. The cutie mark appears only when the anatomical right flank is visible and unobscured.",
+    "author": "WuYe3790",
+    "authorHandle": "WuYe3790",
+    "authorUrl": "https://github.com/WuYe3790",
+    "category": "Others",
+    "collections": [],
+    "license": "Independent AI-generated fan art; non-commercial use only.",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/twilight-sparkle--wuye3790.webp",
+    "sourceUrl": "https://codexpet.top/pets/twilight-sparkle--wuye3790",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- twilight-sparkle--wuye3790",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet twilight-sparkle--wuye3790\""
+  },
+  {
+    "slug": "zichao-xiong--z-kzhang",
+    "name": "自嘲熊",
+    "localizedNames": {},
+    "description": "",
+    "author": "z.kzhang",
+    "authorHandle": "z-kzhang",
+    "authorUrl": "",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "Original AI-generated Codex pet based on a user-provided plush-bear reference. This is not an official Nagano/Jikochu Kuma asset and does not include copied logos, text, or original copyrighted artwork. Permission granted by the creator/uploader for inclusion in the awesome-codex-pet gallery.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/zichao-xiong--z-kzhang.webp",
+    "sourceUrl": "https://codexpet.top/pets/zichao-xiong--z-kzhang",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- zichao-xiong--z-kzhang",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet zichao-xiong--z-kzhang\""
+  },
+  {
+    "slug": "acheron--lingxiaotian",
+    "name": "Acheron",
+    "localizedNames": {
+      "en": "Acheron",
+      "zh": "黄泉"
+    },
+    "description": "An Acheron-inspired fan-art Codex pet with long dark-purple hair, a red hair accent, a tiny sword silhouette, and a calm lethal mood.",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Game Characters",
+    "collections": [
+      "honkai-star-rail"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/acheron--lingxiaotian.webp",
+    "sourceUrl": "https://codexpet.top/pets/acheron--lingxiaotian",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- acheron--lingxiaotian",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet acheron--lingxiaotian\""
+  },
+  {
+    "slug": "aemeath-mini--cunuo",
+    "name": "Aemeath Mini",
+    "localizedNames": {},
+    "description": "",
+    "author": "cuNuo",
+    "authorHandle": "cuNuo",
+    "authorUrl": "https://github.com/cuNuo",
+    "category": "Mascots",
+    "collections": [],
+    "license": "MIT License",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/aemeath-mini--cunuo.webp",
+    "sourceUrl": "https://codexpet.top/pets/aemeath-mini--cunuo",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- aemeath-mini--cunuo",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet aemeath-mini--cunuo\""
+  },
+  {
+    "slug": "aiko--chenxin-dlut",
+    "name": "Aiko",
+    "localizedNames": {
+      "en": "Aiko",
+      "zh": "爱子"
+    },
+    "description": "",
+    "author": "Xin Chen",
+    "authorHandle": "chenxin-dlut",
+    "authorUrl": "https://github.com/chenxin-dlut",
+    "category": "Original Characters",
+    "collections": [],
+    "license": "Personal non-commercial fan use",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/aiko--chenxin-dlut.webp",
+    "sourceUrl": "https://codexpet.top/pets/aiko--chenxin-dlut",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- aiko--chenxin-dlut",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet aiko--chenxin-dlut\""
+  },
+  {
+    "slug": "anya--chenxin-dlut",
+    "name": "Anya",
+    "localizedNames": {
+      "en": "Anya",
+      "zh": "阿尼亚"
+    },
+    "description": "",
+    "author": "Xin Chen",
+    "authorHandle": "chenxin-dlut",
+    "authorUrl": "https://github.com/chenxin-dlut",
+    "category": "Anime Characters",
+    "collections": [
+      "spy-x-family"
+    ],
+    "license": "Personal non-commercial fan use",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/anya--chenxin-dlut.webp",
+    "sourceUrl": "https://codexpet.top/pets/anya--chenxin-dlut",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- anya--chenxin-dlut",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet anya--chenxin-dlut\""
+  },
+  {
+    "slug": "apu--xchangee",
+    "name": "Apu",
+    "localizedNames": {},
+    "description": "",
+    "author": "tal",
+    "authorHandle": "xchangee",
+    "authorUrl": "https://github.com/xchangee",
+    "category": "Mascots",
+    "collections": [],
+    "license": "MIT License",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/apu--xchangee.webp",
+    "sourceUrl": "https://codexpet.top/pets/apu--xchangee",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- apu--xchangee",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet apu--xchangee\""
+  },
+  {
+    "slug": "arlecchino--lingxiaotian",
+    "name": "Arlecchino",
+    "localizedNames": {
+      "en": "Arlecchino",
+      "zh": "阿蕾奇诺"
+    },
+    "description": "An Arlecchino-inspired fan-art Codex pet with white-and-black hair, a black-white-red palette, a short cloak silhouette, and a sharp chibi sprite identity.",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Game Characters",
+    "collections": [
+      "genshin-impact"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/arlecchino--lingxiaotian.webp",
+    "sourceUrl": "https://codexpet.top/pets/arlecchino--lingxiaotian",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- arlecchino--lingxiaotian",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet arlecchino--lingxiaotian\""
+  },
+  {
+    "slug": "asuka--maxg24",
+    "name": "Asuka",
+    "localizedNames": {
+      "en": "Asuka",
+      "zh": "明日香"
+    },
+    "description": "A fiery chibi mecha pilot digital pet inspired by Asuka from Evangelion.",
+    "author": "maxg24",
+    "authorHandle": "maxg24",
+    "authorUrl": "https://codex-pets.net/users/maxg24",
+    "category": "Anime Characters",
+    "collections": [
+      "evangelion"
+    ],
+    "license": "Non-commercial repository redistribution authorized by the original asset creator; permission confirmed by the repository maintainer on 2026-07-18.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/asuka--maxg24.webp",
+    "sourceUrl": "https://codexpet.top/pets/asuka--maxg24",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- asuka--maxg24",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet asuka--maxg24\""
+  },
+  {
+    "slug": "azuma--tairazuma",
+    "name": "Azuma",
+    "localizedNames": {},
+    "description": "A compact Codex digital pet inspired by Azuma, a gentle gyaru schoolgirl with long ash-blonde wavy hair, sleepy blue-gray eyes, a calm sweet expression, and a sailor school uniform with a lime neckerchief; simplify her into a chibi mascot while preserving her soft elegance.",
+    "author": "tairazuma",
+    "authorHandle": "tairazuma",
+    "authorUrl": "",
+    "category": "Human Avatars",
+    "collections": [],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/azuma--tairazuma.webp",
+    "sourceUrl": "https://codexpet.top/pets/azuma--tairazuma",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- azuma--tairazuma",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet azuma--tairazuma\""
+  },
+  {
+    "slug": "becky--natewanggg",
+    "name": "Becky",
+    "localizedNames": {},
+    "description": "",
+    "author": "NateWanggg",
+    "authorHandle": "NateWanggg",
+    "authorUrl": "https://github.com/NateWanggg",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/becky--natewanggg.webp",
+    "sourceUrl": "https://codexpet.top/pets/becky--natewanggg",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- becky--natewanggg",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet becky--natewanggg\""
+  },
+  {
+    "slug": "black-swan--lingxiaotian",
+    "name": "Black Swan",
+    "localizedNames": {
+      "en": "Black Swan",
+      "zh": "黑天鹅"
+    },
+    "description": "A Black Swan-inspired fan-art Codex pet with a dark veil, lavender hair, and a mysterious diviner-like chibi identity.",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Game Characters",
+    "collections": [
+      "honkai-star-rail"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/black-swan--lingxiaotian.webp",
+    "sourceUrl": "https://codexpet.top/pets/black-swan--lingxiaotian",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- black-swan--lingxiaotian",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet black-swan--lingxiaotian\""
+  },
+  {
+    "slug": "bocchi--lingxiaotian",
+    "name": "Bocchi",
+    "localizedNames": {
+      "en": "Bocchi",
+      "zh": "后藤独"
+    },
+    "description": "",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Anime Characters",
+    "collections": [
+      "bocchi-the-rock"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/bocchi--lingxiaotian.webp",
+    "sourceUrl": "https://codexpet.top/pets/bocchi--lingxiaotian",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- bocchi--lingxiaotian",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet bocchi--lingxiaotian\""
+  },
+  {
+    "slug": "buba--yurcek",
+    "name": "Buba",
+    "localizedNames": {},
+    "description": "A cute teal pixel-art companion inspired by the provided Buba reference.",
+    "author": "yurcek",
+    "authorHandle": "yurcek",
+    "authorUrl": "",
+    "category": "Game Characters",
+    "collections": [],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/buba--yurcek.webp",
+    "sourceUrl": "https://codexpet.top/pets/buba--yurcek",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- buba--yurcek",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet buba--yurcek\""
+  },
+  {
+    "slug": "bubu--gbn666",
+    "name": "Bubu",
+    "localizedNames": {},
+    "description": "",
+    "author": "Guo Beining",
+    "authorHandle": "gbn666",
+    "authorUrl": "https://github.com/gbn666",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "MIT License",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/bubu--gbn666.webp",
+    "sourceUrl": "https://codexpet.top/pets/bubu--gbn666",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- bubu--gbn666",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet bubu--gbn666\""
+  },
+  {
+    "slug": "castorice--lingxiaotian",
+    "name": "Castorice",
+    "localizedNames": {
+      "en": "Castorice",
+      "zh": "遐蝶"
+    },
+    "description": "A Castorice-inspired fan-art Codex pet with a purple-black palette, butterfly motifs, long flowing hair, and a gentle mysterious mood.",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Game Characters",
+    "collections": [
+      "honkai-star-rail"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/castorice--lingxiaotian.webp",
+    "sourceUrl": "https://codexpet.top/pets/castorice--lingxiaotian",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- castorice--lingxiaotian",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet castorice--lingxiaotian\""
+  },
+  {
+    "slug": "chen--chenxin-dlut",
+    "name": "Chen",
+    "localizedNames": {
+      "en": "Ch'en",
+      "zh": "陈"
+    },
+    "description": "",
+    "author": "Xin Chen",
+    "authorHandle": "chenxin-dlut",
+    "authorUrl": "https://github.com/chenxin-dlut",
+    "category": "Game Characters",
+    "collections": [
+      "arknights"
+    ],
+    "license": "Personal non-commercial fan use",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/chen--chenxin-dlut.webp",
+    "sourceUrl": "https://codexpet.top/pets/chen--chenxin-dlut",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- chen--chenxin-dlut",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet chen--chenxin-dlut\""
+  },
+  {
+    "slug": "chibi-rei-pet--bendy",
+    "name": "Chibi Rei Pet",
+    "localizedNames": {
+      "en": "Rei Ayanami",
+      "zh": "绫波丽"
+    },
+    "description": "",
+    "author": "Bendy",
+    "authorHandle": "Bendy",
+    "authorUrl": "",
+    "category": "Anime Characters",
+    "collections": [
+      "evangelion"
+    ],
+    "license": "Source author terms; personal non-commercial use only",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/chibi-rei-pet--bendy.webp",
+    "sourceUrl": "https://codexpet.top/pets/chibi-rei-pet--bendy",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- chibi-rei-pet--bendy",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet chibi-rei-pet--bendy\""
+  },
+  {
+    "slug": "chispa--giiilberto-nm",
+    "name": "Chispa",
+    "localizedNames": {},
+    "description": "A tiny rusty helper robot pet with binocular eyes, tank treads, and clamp arms.",
+    "author": "giiilberto_nm",
+    "authorHandle": "giiilberto-nm",
+    "authorUrl": "",
+    "category": "Robots",
+    "collections": [],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/chispa--giiilberto-nm.webp",
+    "sourceUrl": "https://codexpet.top/pets/chispa--giiilberto-nm",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- chispa--giiilberto-nm",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet chispa--giiilberto-nm\""
+  },
+  {
+    "slug": "claude--xiangking",
+    "name": "Claude",
+    "localizedNames": {},
+    "description": "",
+    "author": "XiangWang",
+    "authorHandle": "xiangking",
+    "authorUrl": "https://github.com/xiangking",
+    "category": "Mascots",
+    "collections": [],
+    "license": "MIT License",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/claude--xiangking.webp",
+    "sourceUrl": "https://codexpet.top/pets/claude--xiangking",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- claude--xiangking",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet claude--xiangking\""
+  },
+  {
+    "slug": "codenono--dq02",
+    "name": "CodeNoNo",
+    "localizedNames": {},
+    "description": "",
+    "author": "Dqd02",
+    "authorHandle": "Dqd02",
+    "authorUrl": "https://github.com/Dqd02",
+    "category": "Robots",
+    "collections": [],
+    "license": "Original submission; permission granted for inclusion in the awesome-codex-pet gallery via issue #9",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/codenono--dq02.webp",
+    "sourceUrl": "https://codexpet.top/pets/codenono--dq02",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- codenono--dq02",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet codenono--dq02\""
+  },
+  {
+    "slug": "conan--chenxin-dlut",
+    "name": "Conan",
+    "localizedNames": {
+      "en": "Conan Edogawa",
+      "zh": "江户川柯南"
+    },
+    "description": "",
+    "author": "Xin Chen",
+    "authorHandle": "chenxin-dlut",
+    "authorUrl": "https://github.com/chenxin-dlut",
+    "category": "Anime Characters",
+    "collections": [
+      "detective-conan"
+    ],
+    "license": "Personal non-commercial fan use",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/conan--chenxin-dlut.webp",
+    "sourceUrl": "https://codexpet.top/pets/conan--chenxin-dlut",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- conan--chenxin-dlut",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet conan--chenxin-dlut\""
+  },
+  {
+    "slug": "corgi-companion--cxian0928-afk",
+    "name": "Corgi Companion",
+    "localizedNames": {},
+    "description": "",
+    "author": "cxian0928-afk",
+    "authorHandle": "cxian0928-afk",
+    "authorUrl": "https://github.com/cxian0928-afk",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "MIT License",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/corgi-companion--cxian0928-afk.webp",
+    "sourceUrl": "https://codexpet.top/pets/corgi-companion--cxian0928-afk",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- corgi-companion--cxian0928-afk",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet corgi-companion--cxian0928-afk\""
+  },
+  {
+    "slug": "cyrene--lingxiaotian",
+    "name": "Cyrene",
+    "localizedNames": {
+      "en": "Cyrene",
+      "zh": "昔涟"
+    },
+    "description": "A Cyrene-inspired fan-art Codex pet with long pink-and-white hair, a white-pink-cyan dress, feather-like head ornaments, and a soft dreamy chibi identity.",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Game Characters",
+    "collections": [
+      "honkai-star-rail"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/cyrene--lingxiaotian.webp",
+    "sourceUrl": "https://codexpet.top/pets/cyrene--lingxiaotian",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- cyrene--lingxiaotian",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet cyrene--lingxiaotian\""
+  },
+  {
+    "slug": "twinkle-twinkle--twinkletwinkle",
+    "name": "Dashun's Twinkle Twinkle",
+    "localizedNames": {},
+    "description": "A tiny star-hooded yellow plush companion with a pink freckled face, striped socks, and warm shining energy.",
+    "author": "twinkletwinkle",
+    "authorHandle": "twinkletwinkle",
+    "authorUrl": "",
+    "category": "Mascots",
+    "collections": [],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/twinkle-twinkle--twinkletwinkle.webp",
+    "sourceUrl": "https://codexpet.top/pets/twinkle-twinkle--twinkletwinkle",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- twinkle-twinkle--twinkletwinkle",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet twinkle-twinkle--twinkletwinkle\""
+  },
+  {
+    "slug": "desk-otter--zihualiu1997",
+    "name": "Desk Otter",
+    "localizedNames": {},
+    "description": "A bespectacled desk-worker otter mascot in a blue shirt, animated for Codex task states.",
+    "author": "zihualiu1997",
+    "authorHandle": "zihualiu1997",
+    "authorUrl": "https://github.com/zihualiu1997",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "MIT License",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/desk-otter--zihualiu1997.webp",
+    "sourceUrl": "https://codexpet.top/pets/desk-otter--zihualiu1997",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- desk-otter--zihualiu1997",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet desk-otter--zihualiu1997\""
+  },
+  {
+    "slug": "diana--am",
+    "name": "Diana",
+    "localizedNames": {},
+    "description": "Happy pale doll-like sci-fi child pet in a futuristic cobalt survival coat.",
+    "author": "AM",
+    "authorHandle": "am",
+    "authorUrl": "",
+    "category": "Original Characters",
+    "collections": [],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/diana--am.webp",
+    "sourceUrl": "https://codexpet.top/pets/diana--am",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- diana--am",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet diana--am\""
+  },
+  {
+    "slug": "diandian--lllucasxu",
+    "name": "Diandian",
+    "localizedNames": {},
+    "description": "",
+    "author": "LLLucasXU",
+    "authorHandle": "LLLucasXU",
+    "authorUrl": "https://github.com/LLLucasXU",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "MIT License",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/diandian--lllucasxu.webp",
+    "sourceUrl": "https://codexpet.top/pets/diandian--lllucasxu",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- diandian--lllucasxu",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet diandian--lllucasxu\""
+  },
+  {
+    "slug": "diaoyi-baobao--d1a0y1bb",
+    "name": "Diaoyi Baobao",
+    "localizedNames": {},
+    "description": "",
+    "author": "D1a0y1bb",
+    "authorHandle": "D1a0y1bb",
+    "authorUrl": "https://github.com/D1a0y1bb",
+    "category": "Mascots",
+    "collections": [],
+    "license": "MIT License",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/diaoyi-baobao--d1a0y1bb.webp",
+    "sourceUrl": "https://codexpet.top/pets/diaoyi-baobao--d1a0y1bb",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- diaoyi-baobao--d1a0y1bb",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet diaoyi-baobao--d1a0y1bb\""
+  },
+  {
+    "slug": "dimo-stand--god-wu",
+    "name": "Dimo",
+    "localizedNames": {},
+    "description": "Dimo is a lively blue-and-white small fantasy sprite, like a kitten-fox crossed with a baby dragon, brave and energetic.",
+    "author": "god_wu",
+    "authorHandle": "god-wu",
+    "authorUrl": "",
+    "category": "Game Characters",
+    "collections": [],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/dimo-stand--god-wu.webp",
+    "sourceUrl": "https://codexpet.top/pets/dimo-stand--god-wu",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- dimo-stand--god-wu",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet dimo-stand--god-wu\""
+  },
+  {
+    "slug": "doraemon--xueshi",
+    "name": "Doraemon",
+    "localizedNames": {
+      "en": "Doraemon",
+      "zh": "哆啦A梦"
+    },
+    "description": "A compact blue robot-cat Codex pet inspired by 哆啦A梦, simplified into a pixel-adjacent desktop mascot.",
+    "author": "xueshi",
+    "authorHandle": "xueshi",
+    "authorUrl": "https://codex-pets.net/users/xueshi",
+    "category": "Anime Characters",
+    "collections": [
+      "doraemon"
+    ],
+    "license": "Non-commercial repository redistribution authorized by the original asset creator; permission confirmed by the repository maintainer on 2026-07-18.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/doraemon--xueshi.webp",
+    "sourceUrl": "https://codexpet.top/pets/doraemon--xueshi",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- doraemon--xueshi",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet doraemon--xueshi\""
+  },
+  {
+    "slug": "doro--lingxiaotian",
+    "name": "Doro",
+    "localizedNames": {
+      "en": "Doro",
+      "zh": "桃乐丝（Doro）"
+    },
+    "description": "A compact Codex digital pet inspired by Doro, the vacant pink-haired Dorothy meme creature from Goddess of Victory: NIKKE.",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Game Characters",
+    "collections": [
+      "nikke"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/doro--lingxiaotian.webp",
+    "sourceUrl": "https://codexpet.top/pets/doro--lingxiaotian",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- doro--lingxiaotian",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet doro--lingxiaotian\""
+  },
+  {
+    "slug": "dudu-bubu--clembuilds",
+    "name": "Dudu & Bubu",
+    "localizedNames": {},
+    "description": "A tiny couple pet: Dudu the warm brown bear and Bubu the white panda-bear doing sweet little paired actions together.",
+    "author": "clembuilds",
+    "authorHandle": "clembuilds",
+    "authorUrl": "",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/dudu-bubu--clembuilds.webp",
+    "sourceUrl": "https://codexpet.top/pets/dudu-bubu--clembuilds",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- dudu-bubu--clembuilds",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet dudu-bubu--clembuilds\""
+  },
+  {
+    "slug": "elaina--nyakku-shigure",
+    "name": "Elaina",
+    "localizedNames": {
+      "en": "Elaina",
+      "zh": "伊蕾娜"
+    },
+    "description": "A tiny Ashen Witch digital pet inspired by Elaina, the cute self-confident traveling witch who rides her broom.",
+    "author": "Nyakku Shigure",
+    "authorHandle": "nyakku-shigure",
+    "authorUrl": "https://codex-pets.net/users/nyakku-shigure",
+    "category": "Anime Characters",
+    "collections": [
+      "wandering-witch"
+    ],
+    "license": "Non-commercial repository redistribution authorized by the original asset creator; permission confirmed by the repository maintainer on 2026-07-18.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/elaina--nyakku-shigure.webp",
+    "sourceUrl": "https://codexpet.top/pets/elaina--nyakku-shigure",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- elaina--nyakku-shigure",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet elaina--nyakku-shigure\""
+  },
+  {
+    "slug": "ella-wave--sehjk",
+    "name": "Ella Wave",
+    "localizedNames": {},
+    "description": "A tiny Codex digital pet inspired by Ella, a curious black-and-white cat with chartreuse eyes, a pink nose, mask-like face patches, white chest, and a warm orange flank patch. Hover variant: uses the waving animation when Codex triggers hover jump.",
+    "author": "sehjk",
+    "authorHandle": "sehjk",
+    "authorUrl": "",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/ella-wave--sehjk.webp",
+    "sourceUrl": "https://codexpet.top/pets/ella-wave--sehjk",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- ella-wave--sehjk",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet ella-wave--sehjk\""
+  },
+  {
+    "slug": "eren--ash-sw",
+    "name": "Eren",
+    "localizedNames": {
+      "en": "Eren",
+      "zh": "艾伦"
+    },
+    "description": "A stern anime-scout-inspired Codex pet with a green cloak and determined expression.",
+    "author": "Ash-Sw",
+    "authorHandle": "ash-sw",
+    "authorUrl": "https://codex-pets.net/users/ash-sw",
+    "category": "Anime Characters",
+    "collections": [
+      "attack-on-titan"
+    ],
+    "license": "Non-commercial repository redistribution authorized by the original asset creator; permission confirmed by the repository maintainer on 2026-07-18.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/eren--ash-sw.webp",
+    "sourceUrl": "https://codexpet.top/pets/eren--ash-sw",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- eren--ash-sw",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet eren--ash-sw\""
+  },
+  {
+    "slug": "feixiao--lingxiaotian",
+    "name": "Feixiao",
+    "localizedNames": {
+      "en": "Feixiao",
+      "zh": "飞霄"
+    },
+    "description": "A Feixiao-inspired fan-art Codex pet with white fox-like hair, teal military styling, gold trim, and a crisp athletic silhouette.",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Game Characters",
+    "collections": [
+      "honkai-star-rail"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/feixiao--lingxiaotian.webp",
+    "sourceUrl": "https://codexpet.top/pets/feixiao--lingxiaotian",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- feixiao--lingxiaotian",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet feixiao--lingxiaotian\""
+  },
+  {
+    "slug": "firefly--lingxiaotian",
+    "name": "Firefly",
+    "localizedNames": {
+      "en": "Firefly",
+      "zh": "流萤"
+    },
+    "description": "A pre-transformation Firefly fan-art Codex pet with a soft white, mint, and gold palette.",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Game Characters",
+    "collections": [
+      "honkai-star-rail"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/firefly--lingxiaotian.webp",
+    "sourceUrl": "https://codexpet.top/pets/firefly--lingxiaotian",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- firefly--lingxiaotian",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet firefly--lingxiaotian\""
+  },
+  {
+    "slug": "fleta--natewanggg",
+    "name": "Fleta",
+    "localizedNames": {},
+    "description": "",
+    "author": "NateWanggg",
+    "authorHandle": "NateWanggg",
+    "authorUrl": "https://github.com/NateWanggg",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/fleta--natewanggg.webp",
+    "sourceUrl": "https://codexpet.top/pets/fleta--natewanggg",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- fleta--natewanggg",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet fleta--natewanggg\""
+  },
+  {
+    "slug": "frankie--aygunvarol",
+    "name": "Frankie",
+    "localizedNames": {},
+    "description": "",
+    "author": "Aygun Varol",
+    "authorHandle": "AygunVarol",
+    "authorUrl": "https://github.com/AygunVarol",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "MIT License",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/frankie--aygunvarol.webp",
+    "sourceUrl": "https://codexpet.top/pets/frankie--aygunvarol",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- frankie--aygunvarol",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet frankie--aygunvarol\""
+  },
+  {
+    "slug": "frieren--lingxiaotian",
+    "name": "Frieren",
+    "localizedNames": {
+      "en": "Frieren",
+      "zh": "芙莉莲"
+    },
+    "description": "",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Anime Characters",
+    "collections": [
+      "frieren"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/frieren--lingxiaotian.webp",
+    "sourceUrl": "https://codexpet.top/pets/frieren--lingxiaotian",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- frieren--lingxiaotian",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet frieren--lingxiaotian\""
+  },
+  {
+    "slug": "furina--lingxiaotian",
+    "name": "Furina",
+    "localizedNames": {
+      "en": "Furina",
+      "zh": "芙宁娜"
+    },
+    "description": "A Furina-inspired fan-art Codex pet with a blue-white top hat, theatrical Fontaine styling, and a playful chibi sprite identity.",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Game Characters",
+    "collections": [
+      "genshin-impact"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/furina--lingxiaotian.webp",
+    "sourceUrl": "https://codexpet.top/pets/furina--lingxiaotian",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- furina--lingxiaotian",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet furina--lingxiaotian\""
+  },
+  {
+    "slug": "ganyu--chenxin-dlut",
+    "name": "Ganyu",
+    "localizedNames": {
+      "en": "Ganyu",
+      "zh": "甘雨"
+    },
+    "description": "",
+    "author": "Xin Chen",
+    "authorHandle": "chenxin-dlut",
+    "authorUrl": "https://github.com/chenxin-dlut",
+    "category": "Game Characters",
+    "collections": [
+      "genshin-impact"
+    ],
+    "license": "Personal non-commercial fan use",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/ganyu--chenxin-dlut.webp",
+    "sourceUrl": "https://codexpet.top/pets/ganyu--chenxin-dlut",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- ganyu--chenxin-dlut",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet ganyu--chenxin-dlut\""
+  },
+  {
+    "slug": "goblin--rkwap",
+    "name": "Goblin",
+    "localizedNames": {},
+    "description": "A cute compact Codex digital pet goblin with tiny ears and a mischievous friendly face.",
+    "author": "rkwap",
+    "authorHandle": "rkwap",
+    "authorUrl": "",
+    "category": "Fantasy Creatures",
+    "collections": [],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/goblin--rkwap.webp",
+    "sourceUrl": "https://codexpet.top/pets/goblin--rkwap",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- goblin--rkwap",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet goblin--rkwap\""
+  },
+  {
+    "slug": "gojo--lilokhalikfa",
+    "name": "Gojo",
+    "localizedNames": {
+      "en": "Gojo",
+      "zh": "五条悟"
+    },
+    "description": "A tiny blindfolded white-haired chibi sorcerer companion in Codex digital pet style.",
+    "author": "lilokhalikfa",
+    "authorHandle": "lilokhalikfa",
+    "authorUrl": "https://codex-pets.net/users/lilokhalikfa",
+    "category": "Anime Characters",
+    "collections": [
+      "jujutsu-kaisen"
+    ],
+    "license": "Non-commercial repository redistribution authorized by the original asset creator; permission confirmed by the repository maintainer on 2026-07-18.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/gojo--lilokhalikfa.webp",
+    "sourceUrl": "https://codexpet.top/pets/gojo--lilokhalikfa",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- gojo--lilokhalikfa",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet gojo--lilokhalikfa\""
+  },
+  {
+    "slug": "gpt-muse--opask",
+    "name": "GPT-muse",
+    "localizedNames": {},
+    "description": "A tiny aqua-white Codex companion with silver hair and teal accents.",
+    "author": "opask",
+    "authorHandle": "opask",
+    "authorUrl": "",
+    "category": "Mascots",
+    "collections": [],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/gpt-muse--opask.webp",
+    "sourceUrl": "https://codexpet.top/pets/gpt-muse--opask",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- gpt-muse--opask",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet gpt-muse--opask\""
+  },
+  {
+    "slug": "hajimi--zeyuwang1999",
+    "name": "Hajimi",
+    "localizedNames": {},
+    "description": "",
+    "author": "zeyu.wang",
+    "authorHandle": "zeyuwang1999",
+    "authorUrl": "https://github.com/zeyuwang1999",
+    "category": "Original Characters",
+    "collections": [],
+    "license": "MIT License",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/hajimi--zeyuwang1999.webp",
+    "sourceUrl": "https://codexpet.top/pets/hajimi--zeyuwang1999",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- hajimi--zeyuwang1999",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet hajimi--zeyuwang1999\""
+  },
+  {
+    "slug": "hami--tat",
+    "name": "Hami",
+    "localizedNames": {
+      "en": "Hami",
+      "zh": "哈基米"
+    },
+    "description": "A Hami cat-head meme companion with expressive reactions and a full set of Codex v2 look directions.",
+    "author": "TAT",
+    "authorHandle": "TATcc",
+    "authorUrl": "https://github.com/TATcc",
+    "category": "Memes",
+    "collections": [],
+    "license": "Personal non-commercial use only; original meme author and source unknown",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/hami--tat.webp",
+    "sourceUrl": "https://codexpet.top/pets/hami--tat",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- hami--tat",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet hami--tat\""
+  },
+  {
+    "slug": "hana2--initiatione",
+    "name": "Hana2",
+    "localizedNames": {},
+    "description": "",
+    "author": "initiatione",
+    "authorHandle": "initiatione",
+    "authorUrl": "https://github.com/initiatione",
+    "category": "Original Characters",
+    "collections": [],
+    "license": "MIT License",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/hana2--initiatione.webp",
+    "sourceUrl": "https://codexpet.top/pets/hana2--initiatione",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- hana2--initiatione",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet hana2--initiatione\""
+  },
+  {
+    "slug": "hu-tao--lingxiaotian",
+    "name": "Hu Tao",
+    "localizedNames": {
+      "en": "Hu Tao",
+      "zh": "胡桃"
+    },
+    "description": "A Hu Tao-inspired fan-art Codex pet with a funeral parlor hat, plum-blossom eyes, a black-red palette, and a playful chibi sprite identity.",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Game Characters",
+    "collections": [
+      "genshin-impact"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/hu-tao--lingxiaotian.webp",
+    "sourceUrl": "https://codexpet.top/pets/hu-tao--lingxiaotian",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- hu-tao--lingxiaotian",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet hu-tao--lingxiaotian\""
+  },
+  {
+    "slug": "hyacine--kurisu",
+    "name": "Hyacine",
+    "localizedNames": {
+      "en": "Hyacine",
+      "zh": "风堇"
+    },
+    "description": "Kurisu 使用 Lovart 与 OpenAI 图像生成工具制作并编排的《崩坏：星穹铁道》风堇非官方同人 Codex 宠物。",
+    "author": "Kurisu",
+    "authorHandle": "kurisu994",
+    "authorUrl": "https://github.com/kurisu994",
+    "category": "Game Characters",
+    "collections": [
+      "honkai-star-rail"
+    ],
+    "license": "仅限个人非商业使用。AI 辅助制作的非官方同人作品，不代表或暗示已获得米哈游/HoYoverse 授权；《崩坏：星穹铁道》角色及商标权利归其权利人所有。",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/hyacine--kurisu.webp",
+    "sourceUrl": "https://codexpet.top/pets/hyacine--kurisu",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- hyacine--kurisu",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet hyacine--kurisu\""
+  },
+  {
+    "slug": "ikaros--icarus-alpha",
+    "name": "Ikaros",
+    "localizedNames": {
+      "en": "Ikaros",
+      "zh": "伊卡洛斯"
+    },
+    "description": "A chibi Ikaros desktop pet inspired by Heaven's Lost Property, with pink hair, teal eyes, small wings, white mechanical outfit, chain collar, clear four-finger chibi hands, and a complete round watermelon prop.",
+    "author": "Icarus_Alpha",
+    "authorHandle": "icarus-alpha",
+    "authorUrl": "https://codex-pets.net/users/icarus-alpha",
+    "category": "Anime Characters",
+    "collections": [
+      "heavens-lost-property"
+    ],
+    "license": "Non-commercial repository redistribution authorized by the original asset creator; permission confirmed by the repository maintainer on 2026-07-18.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/ikaros--icarus-alpha.webp",
+    "sourceUrl": "https://codexpet.top/pets/ikaros--icarus-alpha",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- ikaros--icarus-alpha",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet ikaros--icarus-alpha\""
+  },
+  {
+    "slug": "iris--yau-427",
+    "name": "Iris",
+    "localizedNames": {},
+    "description": "An original AI-assisted manga-pop Codex companion with neon hair, spiral blue eyes, a chunky terminal frame, a laptop, and expressive work, waiting, greeting, review, and error animations.",
+    "author": "Yau-427",
+    "authorHandle": "Yau-427",
+    "authorUrl": "https://github.com/Yau-427",
+    "category": "Original Characters",
+    "collections": [],
+    "license": "MIT License; original AI-assisted artwork submitted by Yau-427 with redistribution permission.",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/iris--yau-427.webp",
+    "sourceUrl": "https://codexpet.top/pets/iris--yau-427",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- iris--yau-427",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet iris--yau-427\""
+  },
+  {
+    "slug": "isaac--foggy-whale",
+    "name": "Isaac",
+    "localizedNames": {},
+    "description": "由 Foggywhale 制作，以《The Binding of Isaac》中的 Isaac 为原型的像素风 Codex 宠物。",
+    "author": "Foggywhale",
+    "authorHandle": "Foggy-whale",
+    "authorUrl": "https://github.com/Foggy-whale",
+    "category": "Game Characters",
+    "collections": [],
+    "license": "由投稿者本人制作；仅限非商业使用，禁止商用。",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/isaac--foggy-whale.webp",
+    "sourceUrl": "https://codexpet.top/pets/isaac--foggy-whale",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- isaac--foggy-whale",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet isaac--foggy-whale\""
+  },
+  {
+    "slug": "isekaijoucho--siiverash",
+    "name": "Isekaijoucho",
+    "localizedNames": {},
+    "description": "An Isekaijoucho-inspired fan-art Codex pet with long wavy silver hair, a vivid blue flower ornament, a white-and-ice-blue dress palette, and a compact chibi pixel sprite identity.",
+    "author": "SiIverAsh",
+    "authorHandle": "SiIverAsh",
+    "authorUrl": "https://github.com/SiIverAsh",
+    "category": "Anime Characters",
+    "collections": [
+      "kamitsubaki-studio"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/isekaijoucho--siiverash.webp",
+    "sourceUrl": "https://codexpet.top/pets/isekaijoucho--siiverash",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- isekaijoucho--siiverash",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet isekaijoucho--siiverash\""
+  },
+  {
+    "slug": "jesse-the-fox--itjesse",
+    "name": "JesseTheFox",
+    "localizedNames": {
+      "en": "JesseTheFox",
+      "zh": "阿博"
+    },
+    "description": "An original anthropomorphic fox Codex pet with a PETS OK LED collar, layered blue-gray shorts, expressive actions, and 16 look directions.",
+    "author": "Jesse Zhu",
+    "authorHandle": "ITJesse",
+    "authorUrl": "https://github.com/ITJesse",
+    "category": "Original Characters",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "Non-commercial use only. Original character design and the independently AI-generated final pet asset are credited to Jesse Zhu; reference sheets were used only as private production references.",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/jesse-the-fox--itjesse.webp",
+    "sourceUrl": "https://codexpet.top/pets/jesse-the-fox--itjesse",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- jesse-the-fox--itjesse",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet jesse-the-fox--itjesse\""
+  },
+  {
+    "slug": "jiji--yena",
+    "name": "Jiji",
+    "localizedNames": {},
+    "description": "Jiji is an original cute minimalist black-cat Codex pet with oversized ears, bright oval eyes, a tiny cream nose, slim whiskers, a compact chibi body, and a long expressive tail.",
+    "author": "Yena",
+    "authorHandle": "yena",
+    "authorUrl": "",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/jiji--yena.webp",
+    "sourceUrl": "https://codexpet.top/pets/jiji--yena",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- jiji--yena",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet jiji--yena\""
+  },
+  {
+    "slug": "joker--oytyo",
+    "name": "Joker",
+    "localizedNames": {},
+    "description": "",
+    "author": "oYTYo",
+    "authorHandle": "",
+    "authorUrl": "",
+    "category": "Original Characters",
+    "collections": [],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/joker--oytyo.webp",
+    "sourceUrl": "https://codexpet.top/pets/joker--oytyo",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- joker--oytyo",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet joker--oytyo\""
+  },
+  {
+    "slug": "jolyne-cujoh--d2682787206-sys",
+    "name": "Jolyne Cujoh",
+    "localizedNames": {
+      "en": "Jolyne Cujoh",
+      "zh": "徐伦"
+    },
+    "description": "A pixel-art Jolyne Cujoh Codex pet with green twin buns, a dark blue combat outfit, nine animation states, and 16 look directions.",
+    "author": "d2682787206-sys",
+    "authorHandle": "d2682787206-sys",
+    "authorUrl": "https://github.com/d2682787206-sys",
+    "category": "Anime Characters",
+    "collections": [],
+    "license": "Non-commercial use only; I confirm I have the right to submit this AI-generated fan-art Codex pet.",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/jolyne-cujoh--d2682787206-sys.webp",
+    "sourceUrl": "https://codexpet.top/pets/jolyne-cujoh--d2682787206-sys",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- jolyne-cujoh--d2682787206-sys",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet jolyne-cujoh--d2682787206-sys\""
+  },
+  {
+    "slug": "kaiju-no-8--terry878",
+    "name": "Kaiju No. 8",
+    "localizedNames": {
+      "en": "Kaiju No. 8",
+      "zh": "怪獸8號"
+    },
+    "description": "",
+    "author": "TERRY878",
+    "authorHandle": "TERRY878",
+    "authorUrl": "",
+    "category": "Anime Characters",
+    "collections": [],
+    "license": "Unofficial fan art; non-commercial repository redistribution authorized by TERRY878 for this generated spritesheet; no official affiliation or endorsement.",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/kaiju-no-8--terry878.webp",
+    "sourceUrl": "https://codexpet.top/pets/kaiju-no-8--terry878",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- kaiju-no-8--terry878",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet kaiju-no-8--terry878\""
+  },
+  {
+    "slug": "kamisato-ayaka--lingxiaotian",
+    "name": "Kamisato Ayaka",
+    "localizedNames": {
+      "en": "Kamisato Ayaka",
+      "zh": "神里绫华"
+    },
+    "description": "A Kamisato Ayaka-inspired fan-art Codex pet with a blue-and-white palette, hime-cut silhouette, and a calm elegant chibi identity.",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Game Characters",
+    "collections": [
+      "genshin-impact"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/kamisato-ayaka--lingxiaotian.webp",
+    "sourceUrl": "https://codexpet.top/pets/kamisato-ayaka--lingxiaotian",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- kamisato-ayaka--lingxiaotian",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet kamisato-ayaka--lingxiaotian\""
+  },
+  {
+    "slug": "katana-cheems--thankyou-cheems",
+    "name": "Katana Cheems",
+    "localizedNames": {},
+    "description": "",
+    "author": "Thankyou-Cheems",
+    "authorHandle": "Thankyou-Cheems",
+    "authorUrl": "https://github.com/Thankyou-Cheems",
+    "category": "Memes",
+    "collections": [],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/katana-cheems--thankyou-cheems.webp",
+    "sourceUrl": "https://codexpet.top/pets/katana-cheems--thankyou-cheems",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- katana-cheems--thankyou-cheems",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet katana-cheems--thankyou-cheems\""
+  },
+  {
+    "slug": "kid--chenxin-dlut",
+    "name": "Kid",
+    "localizedNames": {
+      "en": "Kaito Kid",
+      "zh": "怪盗基德"
+    },
+    "description": "",
+    "author": "Xin Chen",
+    "authorHandle": "chenxin-dlut",
+    "authorUrl": "https://github.com/chenxin-dlut",
+    "category": "Anime Characters",
+    "collections": [
+      "detective-conan"
+    ],
+    "license": "Personal non-commercial fan use",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/kid--chenxin-dlut.webp",
+    "sourceUrl": "https://codexpet.top/pets/kid--chenxin-dlut",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- kid--chenxin-dlut",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet kid--chenxin-dlut\""
+  },
+  {
+    "slug": "kid-goku--julianhuang",
+    "name": "Kid Goku",
+    "localizedNames": {
+      "en": "Kid Goku",
+      "zh": "小悟空"
+    },
+    "description": "A tiny Codex pet based on kid Son Goku with classic Dragon Ball action rows.",
+    "author": "JulianHuang",
+    "authorHandle": "julianhuang",
+    "authorUrl": "https://codex-pets.net/users/julianhuang",
+    "category": "Anime Characters",
+    "collections": [
+      "dragon-ball"
+    ],
+    "license": "Non-commercial repository redistribution authorized by the original asset creator; permission confirmed by the repository maintainer on 2026-07-18.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/kid-goku--julianhuang.webp",
+    "sourceUrl": "https://codexpet.top/pets/kid-goku--julianhuang",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- kid-goku--julianhuang",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet kid-goku--julianhuang\""
+  },
+  {
+    "slug": "kiko--untko",
+    "name": "Kiko",
+    "localizedNames": {},
+    "description": "A cheerful color-changing gecko companion with expressive animations and curious eyes.",
+    "author": "untko",
+    "authorHandle": "untko",
+    "authorUrl": "https://github.com/untko",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "CC BY-NC 4.0. The creator owns or controls the Kiko artwork and authorizes its redistribution and modification under CC BY-NC 4.0, without warranty.",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/kiko--untko.webp",
+    "sourceUrl": "https://codexpet.top/pets/kiko--untko",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- kiko--untko",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet kiko--untko\""
+  },
+  {
+    "slug": "kimoju--andiac",
+    "name": "Kimoju",
+    "localizedNames": {},
+    "description": "Kimoju 奇魔猪 is a cute dazed minimalist white line-art pig carrying a small yellow crossbody bag.",
+    "author": "andiac",
+    "authorHandle": "andiac",
+    "authorUrl": "",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/kimoju--andiac.webp",
+    "sourceUrl": "https://codexpet.top/pets/kimoju--andiac",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- kimoju--andiac",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet kimoju--andiac\""
+  },
+  {
+    "slug": "klee--chenxin-dlut",
+    "name": "Klee",
+    "localizedNames": {
+      "en": "Klee",
+      "zh": "可莉"
+    },
+    "description": "",
+    "author": "Xin Chen",
+    "authorHandle": "chenxin-dlut",
+    "authorUrl": "https://github.com/chenxin-dlut",
+    "category": "Game Characters",
+    "collections": [
+      "genshin-impact"
+    ],
+    "license": "Personal non-commercial fan use",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/klee--chenxin-dlut.webp",
+    "sourceUrl": "https://codexpet.top/pets/klee--chenxin-dlut",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- klee--chenxin-dlut",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet klee--chenxin-dlut\""
+  },
+  {
+    "slug": "kuro-chibi--kuroneko-night",
+    "name": "Kuro Chibi",
+    "localizedNames": {
+      "en": "Kuro Chibi",
+      "zh": "Kuro Q版"
+    },
+    "description": "An independently AI-generated chibi Kuro catgirl pet. The final spritesheet was generated and assembled for Codex from the approved Kuro character design; supplied character art and expression stickers were used only as visual references and are not included in this package.",
+    "author": "KuroNeko-night",
+    "authorHandle": "KuroNeko-night",
+    "authorUrl": "https://github.com/KuroNeko-night",
+    "category": "Game Characters",
+    "collections": [],
+    "license": "Independent AI-generated asset; non-commercial use only.",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/kuro-chibi--kuroneko-night.webp",
+    "sourceUrl": "https://codexpet.top/pets/kuro-chibi--kuroneko-night",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- kuro-chibi--kuroneko-night",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet kuro-chibi--kuroneko-night\""
+  },
+  {
+    "slug": "lappland--chenxin-dlut",
+    "name": "Lappland",
+    "localizedNames": {
+      "en": "Lappland",
+      "zh": "拉普兰德"
+    },
+    "description": "",
+    "author": "Xin Chen",
+    "authorHandle": "chenxin-dlut",
+    "authorUrl": "https://github.com/chenxin-dlut",
+    "category": "Game Characters",
+    "collections": [
+      "arknights"
+    ],
+    "license": "Personal non-commercial fan use",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/lappland--chenxin-dlut.webp",
+    "sourceUrl": "https://codexpet.top/pets/lappland--chenxin-dlut",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- lappland--chenxin-dlut",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet lappland--chenxin-dlut\""
+  },
+  {
+    "slug": "levi--emrecb",
+    "name": "Levi",
+    "localizedNames": {
+      "en": "Levi",
+      "zh": "利威尔"
+    },
+    "description": "A tiny airborne sword fighter who jumps, spins, and swings twin blades.",
+    "author": "emrecb",
+    "authorHandle": "emrecb",
+    "authorUrl": "https://codex-pets.net/users/emrecb",
+    "category": "Anime Characters",
+    "collections": [
+      "attack-on-titan"
+    ],
+    "license": "Non-commercial repository redistribution authorized by the original asset creator; permission confirmed by the repository maintainer on 2026-07-18.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/levi--emrecb.webp",
+    "sourceUrl": "https://codexpet.top/pets/levi--emrecb",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- levi--emrecb",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet levi--emrecb\""
+  },
+  {
+    "slug": "lil-swole--gg0805",
+    "name": "Lil Swole",
+    "localizedNames": {},
+    "description": "A cultured, gloriously brainrotted gym-rat icon who curls a computer mouse while his parrot wingman launches dumbbells.",
+    "author": "gg0805",
+    "authorHandle": "gg0805",
+    "authorUrl": "https://github.com/gg0805",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "CC BY-NC 4.0. Original AI-generated artwork created for and submitted by gg0805; no third-party source assets were used.",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/lil-swole--gg0805.webp",
+    "sourceUrl": "https://codexpet.top/pets/lil-swole--gg0805",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- lil-swole--gg0805",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet lil-swole--gg0805\""
+  },
+  {
+    "slug": "linnea--nyakku-shigure",
+    "name": "Linnea",
+    "localizedNames": {},
+    "description": "A tiny Augury Bird fae adventurer with folded head wings and her wavy frost-sprite partner Lumi in her backpack.",
+    "author": "Nyakku Shigure",
+    "authorHandle": "nyakku-shigure",
+    "authorUrl": "",
+    "category": "Original Characters",
+    "collections": [],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/linnea--nyakku-shigure.webp",
+    "sourceUrl": "https://codexpet.top/pets/linnea--nyakku-shigure",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- linnea--nyakku-shigure",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet linnea--nyakku-shigure\""
+  },
+  {
+    "slug": "little-black-mage--libertis",
+    "name": "Little Black Mage",
+    "localizedNames": {},
+    "description": "A tiny original black-mage-inspired Codex companion with glowing eyes, an oversized floppy hat, a short coat, and small boots.",
+    "author": "LIBERTIS",
+    "authorHandle": "libertis",
+    "authorUrl": "",
+    "category": "Game Characters",
+    "collections": [],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/little-black-mage--libertis.webp",
+    "sourceUrl": "https://codexpet.top/pets/little-black-mage--libertis",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- little-black-mage--libertis",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet little-black-mage--libertis\""
+  },
+  {
+    "slug": "little-sheep--mingdong",
+    "name": "Little Sheep",
+    "localizedNames": {},
+    "description": "",
+    "author": "MingDong",
+    "authorHandle": "MingDong",
+    "authorUrl": "",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "CC BY-NC 4.0. Original AI-assisted asset created by MingDong for Codex pet submission; no third-party source asset.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/little-sheep--mingdong.webp",
+    "sourceUrl": "https://codexpet.top/pets/little-sheep--mingdong",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- little-sheep--mingdong",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet little-sheep--mingdong\""
+  },
+  {
+    "slug": "luffy-gear-5--jordsshmords1",
+    "name": "Luffy Gear 5",
+    "localizedNames": {
+      "en": "Luffy Gear 5",
+      "zh": "五档路飞"
+    },
+    "description": "A tiny chibi Codex pet version of Monkey D. Luffy in Gear 5, simplified into a readable animated sprite mascot.",
+    "author": "jordsshmords1",
+    "authorHandle": "jordsshmords1",
+    "authorUrl": "https://codex-pets.net/users/jordsshmords1",
+    "category": "Anime Characters",
+    "collections": [
+      "one-piece"
+    ],
+    "license": "Non-commercial repository redistribution authorized by the original asset creator; permission confirmed by the repository maintainer on 2026-07-18.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/luffy-gear-5--jordsshmords1.webp",
+    "sourceUrl": "https://codexpet.top/pets/luffy-gear-5--jordsshmords1",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- luffy-gear-5--jordsshmords1",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet luffy-gear-5--jordsshmords1\""
+  },
+  {
+    "slug": "lulu--yogazz",
+    "name": "Lulu",
+    "localizedNames": {},
+    "description": "A cheerful rounded yellow-orange 3D toy companion for Codex.",
+    "author": "YoGazz",
+    "authorHandle": "YoGazz",
+    "authorUrl": "https://github.com/YoGazz",
+    "category": "Mascots",
+    "collections": [],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/lulu--yogazz.webp",
+    "sourceUrl": "https://codexpet.top/pets/lulu--yogazz",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- lulu--yogazz",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet lulu--yogazz\""
+  },
+  {
+    "slug": "luna-angel-cat--neve",
+    "name": "luna_angel cat",
+    "localizedNames": {},
+    "description": "A sweet white angel cat with soft gray eyes, a pink halo, tiny wings, a curled tail, and a pink blossom charm.",
+    "author": "Neve",
+    "authorHandle": "neve",
+    "authorUrl": "",
+    "category": "Fantasy Creatures",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/luna-angel-cat--neve.webp",
+    "sourceUrl": "https://codexpet.top/pets/luna-angel-cat--neve",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- luna-angel-cat--neve",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet luna-angel-cat--neve\""
+  },
+  {
+    "slug": "mahiro--lingxiaotian",
+    "name": "Mahiro",
+    "localizedNames": {
+      "en": "Mahiro",
+      "zh": "绪山真寻"
+    },
+    "description": "",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Anime Characters",
+    "collections": [
+      "onimai"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/mahiro--lingxiaotian.webp",
+    "sourceUrl": "https://codexpet.top/pets/mahiro--lingxiaotian",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- mahiro--lingxiaotian",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet mahiro--lingxiaotian\""
+  },
+  {
+    "slug": "mai--dwdestiny",
+    "name": "Mai",
+    "localizedNames": {},
+    "description": "",
+    "author": "DwDestiny",
+    "authorHandle": "DwDestiny",
+    "authorUrl": "https://github.com/DwDestiny",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "MIT License",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/mai--dwdestiny.webp",
+    "sourceUrl": "https://codexpet.top/pets/mai--dwdestiny",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- mai--dwdestiny",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet mai--dwdestiny\""
+  },
+  {
+    "slug": "makimamini--1sh1ro",
+    "name": "MakimaMini",
+    "localizedNames": {
+      "en": "Makima",
+      "zh": "玛奇玛"
+    },
+    "description": "",
+    "author": "1sh1ro",
+    "authorHandle": "1sh1ro",
+    "authorUrl": "",
+    "category": "Anime Characters",
+    "collections": [
+      "chainsaw-man"
+    ],
+    "license": "Source author terms; personal non-commercial use only",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/makimamini--1sh1ro.webp",
+    "sourceUrl": "https://codexpet.top/pets/makimamini--1sh1ro",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- makimamini--1sh1ro",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet makimamini--1sh1ro\""
+  },
+  {
+    "slug": "makisekurisu--m1gr4ine",
+    "name": "Makise Kurisu",
+    "localizedNames": {
+      "en": "Makise Kurisu",
+      "zh": "牧濑红莉栖"
+    },
+    "description": "",
+    "author": "m1gr4ine",
+    "authorHandle": "m1gr4ine",
+    "authorUrl": "",
+    "category": "Anime Characters",
+    "collections": [
+      "steins-gate"
+    ],
+    "license": "Source author terms; personal non-commercial use only",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/makisekurisu--m1gr4ine.webp",
+    "sourceUrl": "https://codexpet.top/pets/makisekurisu--m1gr4ine",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- makisekurisu--m1gr4ine",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet makisekurisu--m1gr4ine\""
+  },
+  {
+    "slug": "march-7th--chenxin-dlut",
+    "name": "March 7th",
+    "localizedNames": {
+      "en": "March 7th",
+      "zh": "三月七"
+    },
+    "description": "",
+    "author": "Xin Chen",
+    "authorHandle": "chenxin-dlut",
+    "authorUrl": "https://github.com/chenxin-dlut",
+    "category": "Game Characters",
+    "collections": [
+      "honkai-star-rail"
+    ],
+    "license": "Personal non-commercial fan use",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/march-7th--chenxin-dlut.webp",
+    "sourceUrl": "https://codexpet.top/pets/march-7th--chenxin-dlut",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- march-7th--chenxin-dlut",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet march-7th--chenxin-dlut\""
+  },
+  {
+    "slug": "mellow-duck--sally-entr",
+    "name": "Mellow Duck",
+    "localizedNames": {},
+    "description": "A soft hand-drawn yellow duck companion restored one version further back, with corrected Codex pet rows and cleaned cutouts.",
+    "author": "sally_entr",
+    "authorHandle": "sally-entr",
+    "authorUrl": "",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/mellow-duck--sally-entr.webp",
+    "sourceUrl": "https://codexpet.top/pets/mellow-duck--sally-entr",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- mellow-duck--sally-entr",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet mellow-duck--sally-entr\""
+  },
+  {
+    "slug": "mihari--hyoni1129",
+    "name": "Mihari",
+    "localizedNames": {},
+    "description": "",
+    "author": "Jeonghan Lee (@Hyoni1129)",
+    "authorHandle": "Hyoni1129",
+    "authorUrl": "https://github.com/Hyoni1129",
+    "category": "Anime Characters",
+    "collections": [
+      "onimai"
+    ],
+    "license": "CC BY-NC 4.0; unofficial fan-made non-commercial pet; no official ONIMAI artwork, screenshots, logos, or source assets are included; underlying character rights belong to their respective rights holders.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/mihari--hyoni1129.webp",
+    "sourceUrl": "https://codexpet.top/pets/mihari--hyoni1129",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- mihari--hyoni1129",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet mihari--hyoni1129\""
+  },
+  {
+    "slug": "mika--rotl24",
+    "name": "Mika",
+    "localizedNames": {},
+    "description": "",
+    "author": "ROTl24",
+    "authorHandle": "ROTl24",
+    "authorUrl": "https://github.com/ROTl24",
+    "category": "Original Characters",
+    "collections": [],
+    "license": "MIT License",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/mika--rotl24.webp",
+    "sourceUrl": "https://codexpet.top/pets/mika--rotl24",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- mika--rotl24",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet mika--rotl24\""
+  },
+  {
+    "slug": "mikoto--lingxiaotian",
+    "name": "Mikoto",
+    "localizedNames": {
+      "en": "Mikoto",
+      "zh": "御坂美琴"
+    },
+    "description": "",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Anime Characters",
+    "collections": [
+      "a-certain-scientific-railgun"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/mikoto--lingxiaotian.webp",
+    "sourceUrl": "https://codexpet.top/pets/mikoto--lingxiaotian",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- mikoto--lingxiaotian",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet mikoto--lingxiaotian\""
+  },
+  {
+    "slug": "miku--lingxiaotian",
+    "name": "Miku",
+    "localizedNames": {
+      "en": "Miku",
+      "zh": "初音未来"
+    },
+    "description": "",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Anime Characters",
+    "collections": [],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/miku--lingxiaotian.webp",
+    "sourceUrl": "https://codexpet.top/pets/miku--lingxiaotian",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- miku--lingxiaotian",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet miku--lingxiaotian\""
+  },
+  {
+    "slug": "mimi--spacebody",
+    "name": "Mimi",
+    "localizedNames": {},
+    "description": "",
+    "author": "Jerry",
+    "authorHandle": "Spacebody",
+    "authorUrl": "https://github.com/Spacebody",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "MIT License",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/mimi--spacebody.webp",
+    "sourceUrl": "https://codexpet.top/pets/mimi--spacebody",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- mimi--spacebody",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet mimi--spacebody\""
+  },
+  {
+    "slug": "minty--somnusochi",
+    "name": "Minty",
+    "localizedNames": {},
+    "description": "A mint-haired animated companion with nine activity animations and sixteen v2 look directions.",
+    "author": "Somnusochi",
+    "authorHandle": "Somnusochi",
+    "authorUrl": "https://github.com/Somnusochi",
+    "category": "Original Characters",
+    "collections": [],
+    "license": "MIT License",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/minty--somnusochi.webp",
+    "sourceUrl": "https://codexpet.top/pets/minty--somnusochi",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- minty--somnusochi",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet minty--somnusochi\""
+  },
+  {
+    "slug": "misaka-network--ldl1234",
+    "name": "Misaka Network",
+    "localizedNames": {
+      "en": "Misaka Network",
+      "zh": "御坂网络"
+    },
+    "description": "A v2 pixel-art Misaka Network fan pet with a beige school uniform, black cat, mechanical equipment, electric effects, a giant turbine, and 16 look directions.",
+    "author": "LyuDonglian",
+    "authorHandle": "ldl1234",
+    "authorUrl": "https://github.com/ldl1234",
+    "category": "Anime Characters",
+    "collections": [
+      "a-certain-scientific-railgun"
+    ],
+    "license": "MIT",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/misaka-network--ldl1234.webp",
+    "sourceUrl": "https://codexpet.top/pets/misaka-network--ldl1234",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- misaka-network--ldl1234",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet misaka-network--ldl1234\""
+  },
+  {
+    "slug": "miyabi--eric-terminal",
+    "name": "Miyabi",
+    "localizedNames": {
+      "en": "Miyabi",
+      "zh": "星见雅"
+    },
+    "description": "A chibi Hoshimi Miyabi desktop pet from Zenless Zone Zero: a composed Section 6 swordswoman with long black hair, fox ears, and vivid red eyes.",
+    "author": "Eric-Terminal",
+    "authorHandle": "eric-terminal",
+    "authorUrl": "https://codex-pets.net/users/eric-terminal",
+    "category": "Game Characters",
+    "collections": [
+      "zenless-zone-zero"
+    ],
+    "license": "Non-commercial repository redistribution authorized by the original asset creator; permission confirmed by the repository maintainer on 2026-07-18.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/miyabi--eric-terminal.webp",
+    "sourceUrl": "https://codexpet.top/pets/miyabi--eric-terminal",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- miyabi--eric-terminal",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet miyabi--eric-terminal\""
+  },
+  {
+    "slug": "moomew-coder-cat--ping",
+    "name": "MooMew Coder",
+    "localizedNames": {},
+    "description": "A chibi tuxedo cat coding companion with laptop, yarn, review, jump, and error animations.",
+    "author": "ping",
+    "authorHandle": "ping",
+    "authorUrl": "",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/moomew-coder-cat--ping.webp",
+    "sourceUrl": "https://codexpet.top/pets/moomew-coder-cat--ping",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- moomew-coder-cat--ping",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet moomew-coder-cat--ping\""
+  },
+  {
+    "slug": "nahida--lingxiaotian",
+    "name": "Nahida",
+    "localizedNames": {
+      "en": "Nahida",
+      "zh": "纳西妲"
+    },
+    "description": "A Nahida-inspired fan-art Codex pet with a white-and-mint palette, leaf ornaments, and a gentle forest-archon chibi identity.",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Game Characters",
+    "collections": [
+      "genshin-impact"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/nahida--lingxiaotian.webp",
+    "sourceUrl": "https://codexpet.top/pets/nahida--lingxiaotian",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- nahida--lingxiaotian",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet nahida--lingxiaotian\""
+  },
+  {
+    "slug": "navia--lingxiaotian",
+    "name": "Navia",
+    "localizedNames": {
+      "en": "Navia",
+      "zh": "娜维娅"
+    },
+    "description": "A Navia-inspired fan-art Codex pet with a black-and-gold outfit, ornate hat, and bright aristocratic chibi identity.",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Game Characters",
+    "collections": [
+      "genshin-impact"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/navia--lingxiaotian.webp",
+    "sourceUrl": "https://codexpet.top/pets/navia--lingxiaotian",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- navia--lingxiaotian",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet navia--lingxiaotian\""
+  },
+  {
+    "slug": "night-neko--netizenxuan",
+    "name": "Night Neko",
+    "localizedNames": {},
+    "description": "",
+    "author": "netizenXuan",
+    "authorHandle": "netizenXuan",
+    "authorUrl": "https://github.com/netizenXuan",
+    "category": "Fantasy Creatures",
+    "collections": [],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/night-neko--netizenxuan.webp",
+    "sourceUrl": "https://codexpet.top/pets/night-neko--netizenxuan",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- night-neko--netizenxuan",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet night-neko--netizenxuan\""
+  },
+  {
+    "slug": "nimbus--soraberu",
+    "name": "Nimbus",
+    "localizedNames": {
+      "en": "Nimbus",
+      "zh": "筋斗云悟空"
+    },
+    "description": "A tiny chibi martial-arts kid riding a golden cloud companion.",
+    "author": "soraberu",
+    "authorHandle": "soraberu",
+    "authorUrl": "https://codex-pets.net/users/soraberu",
+    "category": "Anime Characters",
+    "collections": [
+      "dragon-ball"
+    ],
+    "license": "Non-commercial repository redistribution authorized by the original asset creator; permission confirmed by the repository maintainer on 2026-07-18.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/nimbus--soraberu.webp",
+    "sourceUrl": "https://codexpet.top/pets/nimbus--soraberu",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- nimbus--soraberu",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet nimbus--soraberu\""
+  },
+  {
+    "slug": "paimon--lingxiaotian",
+    "name": "Paimon",
+    "localizedNames": {
+      "en": "Paimon",
+      "zh": "派蒙"
+    },
+    "description": "",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Game Characters",
+    "collections": [
+      "genshin-impact"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/paimon--lingxiaotian.webp",
+    "sourceUrl": "https://codexpet.top/pets/paimon--lingxiaotian",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- paimon--lingxiaotian",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet paimon--lingxiaotian\""
+  },
+  {
+    "slug": "panda--jason-bai",
+    "name": "Panda",
+    "localizedNames": {},
+    "description": "",
+    "author": "Jason Bai",
+    "authorHandle": "Jason-Bai",
+    "authorUrl": "https://github.com/Jason-Bai",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "MIT License",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/panda--jason-bai.webp",
+    "sourceUrl": "https://codexpet.top/pets/panda--jason-bai",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- panda--jason-bai",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet panda--jason-bai\""
+  },
+  {
+    "slug": "phoebe--chenxin-dlut",
+    "name": "Phoebe",
+    "localizedNames": {
+      "en": "Phoebe",
+      "zh": "菲比"
+    },
+    "description": "",
+    "author": "Xin Chen",
+    "authorHandle": "chenxin-dlut",
+    "authorUrl": "https://github.com/chenxin-dlut",
+    "category": "Game Characters",
+    "collections": [
+      "wuthering-waves"
+    ],
+    "license": "Personal non-commercial fan use",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/phoebe--chenxin-dlut.webp",
+    "sourceUrl": "https://codexpet.top/pets/phoebe--chenxin-dlut",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- phoebe--chenxin-dlut",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet phoebe--chenxin-dlut\""
+  },
+  {
+    "slug": "pixel-duck--flamurmaliqi",
+    "name": "Pixel Duck",
+    "localizedNames": {},
+    "description": "An original pixel duck that spins through the same eight-frame loop in every Codex state.",
+    "author": "Flamur Maliqi",
+    "authorHandle": "FlamurMaliqi",
+    "authorUrl": "https://github.com/FlamurMaliqi",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "CC BY 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/pixel-duck--flamurmaliqi.webp",
+    "sourceUrl": "https://codexpet.top/pets/pixel-duck--flamurmaliqi",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- pixel-duck--flamurmaliqi",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet pixel-duck--flamurmaliqi\""
+  },
+  {
+    "slug": "raiden-shogun--lingxiaotian",
+    "name": "Raiden Shogun",
+    "localizedNames": {
+      "en": "Raiden Shogun",
+      "zh": "雷电将军"
+    },
+    "description": "A Raiden Shogun-inspired fan-art Codex pet with long purple hair, electro violet accents, a kimono-like silhouette, and a dignified archon mood.",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Game Characters",
+    "collections": [
+      "genshin-impact"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/raiden-shogun--lingxiaotian.webp",
+    "sourceUrl": "https://codexpet.top/pets/raiden-shogun--lingxiaotian",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- raiden-shogun--lingxiaotian",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet raiden-shogun--lingxiaotian\""
+  },
+  {
+    "slug": "reimu--lingxiaotian",
+    "name": "Reimu",
+    "localizedNames": {
+      "en": "Reimu",
+      "zh": "博丽灵梦"
+    },
+    "description": "",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Game Characters",
+    "collections": [
+      "touhou-project"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/reimu--lingxiaotian.webp",
+    "sourceUrl": "https://codexpet.top/pets/reimu--lingxiaotian",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- reimu--lingxiaotian",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet reimu--lingxiaotian\""
+  },
+  {
+    "slug": "rem--l1",
+    "name": "Rem",
+    "localizedNames": {
+      "en": "Rem",
+      "zh": "蕾姆"
+    },
+    "description": "Just a cute Rem that loves ice cream. 一只喜欢冰淇淋的可爱蕾姆。Балмұздақты жақсы көретін сүйкімді Рем.",
+    "author": "l1",
+    "authorHandle": "l1",
+    "authorUrl": "https://codex-pets.net/users/l1",
+    "category": "Anime Characters",
+    "collections": [
+      "re-zero"
+    ],
+    "license": "Non-commercial repository redistribution authorized by the original asset creator; permission confirmed by the repository maintainer on 2026-07-18.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/rem--l1.webp",
+    "sourceUrl": "https://codexpet.top/pets/rem--l1",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- rem--l1",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet rem--l1\""
+  },
+  {
+    "slug": "remielle-dan--erlla",
+    "name": "Remielle-Dan / Leimi",
+    "localizedNames": {
+      "en": "Remielle-Dan / Leimi",
+      "zh": "蕾米埃尔·丹 / 蕾米"
+    },
+    "description": "《绝区零》中的蕾米埃尔·丹，初代虚狩之一。",
+    "author": "Erlla",
+    "authorHandle": "Erlla",
+    "authorUrl": "https://github.com/Erlla",
+    "category": "Game Characters",
+    "collections": [
+      "zenless-zone-zero"
+    ],
+    "license": "Personal non-commercial use only. The original character and related intellectual property belong to miHoYo/HoYoverse.",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/remielle-dan--erlla.webp",
+    "sourceUrl": "https://codexpet.top/pets/remielle-dan--erlla",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- remielle-dan--erlla",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet remielle-dan--erlla\""
+  },
+  {
+    "slug": "rinami--siiverash",
+    "name": "Rinami Himesaki",
+    "localizedNames": {},
+    "description": "A Rinami Himesaki-inspired fan-art Codex pet with long wavy light-brown hair, crown-braid styling, a navy-and-gold school-uniform palette, and a compact chibi pixel sprite identity.",
+    "author": "SiIverAsh",
+    "authorHandle": "SiIverAsh",
+    "authorUrl": "https://github.com/SiIverAsh",
+    "category": "Anime Characters",
+    "collections": [
+      "gakuen-idolmaster"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/rinami--siiverash.webp",
+    "sourceUrl": "https://codexpet.top/pets/rinami--siiverash",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- rinami--siiverash",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet rinami--siiverash\""
+  },
+  {
+    "slug": "robin--lingxiaotian",
+    "name": "Robin",
+    "localizedNames": {
+      "en": "Robin",
+      "zh": "知更鸟"
+    },
+    "description": "A Robin-inspired fan-art Codex pet with a pale blue-and-white stage costume, split golden halo, wing ornaments, and a calm singer-like chibi identity.",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Game Characters",
+    "collections": [
+      "honkai-star-rail"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/robin--lingxiaotian.webp",
+    "sourceUrl": "https://codexpet.top/pets/robin--lingxiaotian",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- robin--lingxiaotian",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet robin--lingxiaotian\""
+  },
+  {
+    "slug": "rook--klubbyte",
+    "name": "Rook",
+    "localizedNames": {},
+    "description": "A tiny survivalist raccoon companion with a calm ready-for-anything attitude.",
+    "author": "KlubByte",
+    "authorHandle": "klubbyte",
+    "authorUrl": "",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/rook--klubbyte.webp",
+    "sourceUrl": "https://codexpet.top/pets/rook--klubbyte",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- rook--klubbyte",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet rook--klubbyte\""
+  },
+  {
+    "slug": "roxy-pixel--gravity",
+    "name": "Roxy Pixel",
+    "localizedNames": {},
+    "description": "Pixel Roxy mage pet with ornate long staff.",
+    "author": "gravity",
+    "authorHandle": "gravity",
+    "authorUrl": "",
+    "category": "Anime Characters",
+    "collections": [],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/roxy-pixel--gravity.webp",
+    "sourceUrl": "https://codexpet.top/pets/roxy-pixel--gravity",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- roxy-pixel--gravity",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet roxy-pixel--gravity\""
+  },
+  {
+    "slug": "ruan-mei--lingxiaotian",
+    "name": "Ruan Mei",
+    "localizedNames": {
+      "en": "Ruan Mei",
+      "zh": "阮·梅"
+    },
+    "description": "A Ruan Mei-inspired fan-art Codex pet with a teal palette, floral hair ornament, and a calm, elegant chibi sprite identity.",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Game Characters",
+    "collections": [
+      "honkai-star-rail"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/ruan-mei--lingxiaotian.webp",
+    "sourceUrl": "https://codexpet.top/pets/ruan-mei--lingxiaotian",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- ruan-mei--lingxiaotian",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet ruan-mei--lingxiaotian\""
+  },
+  {
+    "slug": "ruruka--ltmcliao-cmyk",
+    "name": "RuRuKa",
+    "localizedNames": {},
+    "description": "",
+    "author": "ltmcliao-cmyk",
+    "authorHandle": "ltmcliao-cmyk",
+    "authorUrl": "https://github.com/ltmcliao-cmyk",
+    "category": "Original Characters",
+    "collections": [],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/ruruka--ltmcliao-cmyk.webp",
+    "sourceUrl": "https://codexpet.top/pets/ruruka--ltmcliao-cmyk",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- ruruka--ltmcliao-cmyk",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet ruruka--ltmcliao-cmyk\""
+  },
+  {
+    "slug": "saber--petdex-zhenyou-ling",
+    "name": "Saber",
+    "localizedNames": {
+      "en": "Saber",
+      "zh": "阿尔托莉雅"
+    },
+    "description": "",
+    "author": "真宵 绫.",
+    "authorHandle": "真宵 绫.",
+    "authorUrl": "",
+    "category": "Anime Characters",
+    "collections": [
+      "fate"
+    ],
+    "license": "Source author terms; personal non-commercial use only",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/saber--petdex-zhenyou-ling.webp",
+    "sourceUrl": "https://codexpet.top/pets/saber--petdex-zhenyou-ling",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- saber--petdex-zhenyou-ling",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet saber--petdex-zhenyou-ling\""
+  },
+  {
+    "slug": "gintoki-pixel--yuu-m",
+    "name": "Sakata Gintoki",
+    "localizedNames": {
+      "en": "Sakata Gintoki",
+      "zh": "坂田银时"
+    },
+    "description": "",
+    "author": "Yuu M.",
+    "authorHandle": "Yuu M.",
+    "authorUrl": "",
+    "category": "Anime Characters",
+    "collections": [
+      "gintama"
+    ],
+    "license": "Source author terms; personal non-commercial use only",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/gintoki-pixel--yuu-m.webp",
+    "sourceUrl": "https://codexpet.top/pets/gintoki-pixel--yuu-m",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- gintoki-pixel--yuu-m",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet gintoki-pixel--yuu-m\""
+  },
+  {
+    "slug": "saki--rookie-09",
+    "name": "Saki",
+    "localizedNames": {},
+    "description": "",
+    "author": "rookie-09",
+    "authorHandle": "rookie-09",
+    "authorUrl": "https://github.com/rookie-09",
+    "category": "Mascots",
+    "collections": [],
+    "license": "MIT License",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/saki--rookie-09.webp",
+    "sourceUrl": "https://codexpet.top/pets/saki--rookie-09",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- saki--rookie-09",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet saki--rookie-09\""
+  },
+  {
+    "slug": "miu-meo--lemon-z",
+    "name": "SalaryCat",
+    "localizedNames": {
+      "en": "SalaryCat",
+      "zh": "月薪喵"
+    },
+    "description": "Chú mèo kem mít ướt với bụng trắng lớn, nước mắt xanh và dáng lắc lư đáng yêu.",
+    "author": "LemonZ",
+    "authorHandle": "lemon-z",
+    "authorUrl": "",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/miu-meo--lemon-z.webp",
+    "sourceUrl": "https://codexpet.top/pets/miu-meo--lemon-z",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- miu-meo--lemon-z",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet miu-meo--lemon-z\""
+  },
+  {
+    "slug": "salary-cat--zuochunjie",
+    "name": "SalaryCat",
+    "localizedNames": {
+      "en": "SalaryCat",
+      "zh": "月薪喵"
+    },
+    "description": "An AI-assisted Codex pet adaptation of Einswen's SalaryCat, extended with nine standard animations and sixteen clockwise look directions.",
+    "author": "Zuochunjie",
+    "authorHandle": "Zuochunjie",
+    "authorUrl": "https://github.com/Zuochunjie",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "CC BY-NC 4.0 for this adapted pet artwork; derived from Einswen/SalaryCat under Apache-2.0. Non-commercial repository use only.",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/salary-cat--zuochunjie.webp",
+    "sourceUrl": "https://codexpet.top/pets/salary-cat--zuochunjie",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- salary-cat--zuochunjie",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet salary-cat--zuochunjie\""
+  },
+  {
+    "slug": "shian-helper--mistyshen",
+    "name": "Shian",
+    "localizedNames": {},
+    "description": "",
+    "author": "mistyShen",
+    "authorHandle": "mistyShen",
+    "authorUrl": "https://github.com/mistyShen",
+    "category": "Original Characters",
+    "collections": [],
+    "license": "MIT License",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/shian-helper--mistyshen.webp",
+    "sourceUrl": "https://codexpet.top/pets/shian-helper--mistyshen",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- shian-helper--mistyshen",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet shian-helper--mistyshen\""
+  },
+  {
+    "slug": "shinchan--chenxin-dlut",
+    "name": "Shinchan",
+    "localizedNames": {
+      "en": "Shin-chan",
+      "zh": "野原新之助"
+    },
+    "description": "",
+    "author": "Xin Chen",
+    "authorHandle": "chenxin-dlut",
+    "authorUrl": "https://github.com/chenxin-dlut",
+    "category": "Anime Characters",
+    "collections": [
+      "crayon-shinchan"
+    ],
+    "license": "Personal non-commercial fan use",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/shinchan--chenxin-dlut.webp",
+    "sourceUrl": "https://codexpet.top/pets/shinchan--chenxin-dlut",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- shinchan--chenxin-dlut",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet shinchan--chenxin-dlut\""
+  },
+  {
+    "slug": "silver-wolf--lingxiaotian",
+    "name": "Silver Wolf",
+    "localizedNames": {
+      "en": "Silver Wolf",
+      "zh": "银狼"
+    },
+    "description": "A Silver Wolf-inspired fan-art Codex pet with short silver-lavender hair, gamer-hacker goggles, a black-and-purple techwear palette, and a compact chibi sprite identity.",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Game Characters",
+    "collections": [
+      "honkai-star-rail"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/silver-wolf--lingxiaotian.webp",
+    "sourceUrl": "https://codexpet.top/pets/silver-wolf--lingxiaotian",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- silver-wolf--lingxiaotian",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet silver-wolf--lingxiaotian\""
+  },
+  {
+    "slug": "sonetto--chenxin-dlut",
+    "name": "Sonetto",
+    "localizedNames": {
+      "en": "Sonetto",
+      "zh": "十四行诗"
+    },
+    "description": "",
+    "author": "Xin Chen",
+    "authorHandle": "chenxin-dlut",
+    "authorUrl": "https://github.com/chenxin-dlut",
+    "category": "Game Characters",
+    "collections": [
+      "reverse-1999"
+    ],
+    "license": "Personal non-commercial fan use",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/sonetto--chenxin-dlut.webp",
+    "sourceUrl": "https://codexpet.top/pets/sonetto--chenxin-dlut",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- sonetto--chenxin-dlut",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet sonetto--chenxin-dlut\""
+  },
+  {
+    "slug": "sparkle--lingxiaotian",
+    "name": "Sparkle",
+    "localizedNames": {
+      "en": "Sparkle",
+      "zh": "花火"
+    },
+    "description": "A Sparkle-inspired fan-art Codex pet with a playful red-black palette, twin tails, and a theatrical mask.",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Game Characters",
+    "collections": [
+      "honkai-star-rail"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/sparkle--lingxiaotian.webp",
+    "sourceUrl": "https://codexpet.top/pets/sparkle--lingxiaotian",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- sparkle--lingxiaotian",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet sparkle--lingxiaotian\""
+  },
+  {
+    "slug": "spellbook--seymour",
+    "name": "Spellbook",
+    "localizedNames": {},
+    "description": "An open magical book that talks without eyes, carrying quiet wisdom with small attached magic around its pages.",
+    "author": "seymour",
+    "authorHandle": "seymour",
+    "authorUrl": "",
+    "category": "Objects & Props",
+    "collections": [],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/spellbook--seymour.webp",
+    "sourceUrl": "https://codexpet.top/pets/spellbook--seymour",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- spellbook--seymour",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet spellbook--seymour\""
+  },
+  {
+    "slug": "starcorn--alterhq",
+    "name": "Starcorn",
+    "localizedNames": {},
+    "description": "A white chibi unicorn with a multicolor horn and a yellow star marking.",
+    "author": "Alter",
+    "authorHandle": "alterhq",
+    "authorUrl": "https://github.com/alterhq",
+    "category": "Fantasy Creatures",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "MIT License",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/starcorn--alterhq.webp",
+    "sourceUrl": "https://codexpet.top/pets/starcorn--alterhq",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- starcorn--alterhq",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet starcorn--alterhq\""
+  },
+  {
+    "slug": "takamatsu-tomori--a1wace-dev",
+    "name": "Takamatsu Tomori",
+    "localizedNames": {
+      "en": "Takamatsu Tomori",
+      "zh": "高松灯"
+    },
+    "description": "A soft-pixel chibi pet inspired by Takamatsu Tomori, with her charcoal bob, crossed hairpins, blue-gray layered outfit, and quiet but readable task reactions.",
+    "author": "A1w",
+    "authorHandle": "A1wace-dev",
+    "authorUrl": "",
+    "category": "Anime Characters",
+    "collections": [],
+    "license": "Non-commercial use only. AI-assisted fan-art Codex pet adaptation by A1w; no official affiliation or commercial use permitted.",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/takamatsu-tomori--a1wace-dev.webp",
+    "sourceUrl": "https://codexpet.top/pets/takamatsu-tomori--a1wace-dev",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- takamatsu-tomori--a1wace-dev",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet takamatsu-tomori--a1wace-dev\""
+  },
+  {
+    "slug": "tangdouren--carl312",
+    "name": "Tangdouren",
+    "localizedNames": {},
+    "description": "A chibi big-headed girl pet with side-parted brown bob hair and glossy eyes.",
+    "author": "Carl-312",
+    "authorHandle": "Carl-312",
+    "authorUrl": "https://github.com/Carl-312",
+    "category": "Human Avatars",
+    "collections": [],
+    "license": "MIT License",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/tangdouren--carl312.webp",
+    "sourceUrl": "https://codexpet.top/pets/tangdouren--carl312",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- tangdouren--carl312",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet tangdouren--carl312\""
+  },
+  {
+    "slug": "teddy--danieloleary",
+    "name": "Teddy",
+    "localizedNames": {},
+    "description": "",
+    "author": "Daniel O'Leary",
+    "authorHandle": "danieloleary",
+    "authorUrl": "https://github.com/danieloleary",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "Original; permission granted for inclusion in the awesome-codex-pet gallery",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/teddy--danieloleary.webp",
+    "sourceUrl": "https://codexpet.top/pets/teddy--danieloleary",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- teddy--danieloleary",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet teddy--danieloleary\""
+  },
+  {
+    "slug": "tian-hua-hua--d1a0y1bb",
+    "name": "Tian Hua Hua",
+    "localizedNames": {},
+    "description": "",
+    "author": "D1a0y1bb",
+    "authorHandle": "D1a0y1bb",
+    "authorUrl": "https://github.com/D1a0y1bb",
+    "category": "Animals",
+    "collections": [
+      "animal-companions"
+    ],
+    "license": "MIT License",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/tian-hua-hua--d1a0y1bb.webp",
+    "sourceUrl": "https://codexpet.top/pets/tian-hua-hua--d1a0y1bb",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- tian-hua-hua--d1a0y1bb",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet tian-hua-hua--d1a0y1bb\""
+  },
+  {
+    "slug": "tingyun--lingxiaotian",
+    "name": "Tingyun",
+    "localizedNames": {
+      "en": "Tingyun",
+      "zh": "停云"
+    },
+    "description": "A Tingyun-inspired fan-art Codex pet with fox ears, a plush tail, green eyes, and a warm gold-brown palette in a compact chibi sprite style.",
+    "author": "Lingxiaotian",
+    "authorHandle": "legeling",
+    "authorUrl": "https://github.com/legeling",
+    "category": "Game Characters",
+    "collections": [
+      "honkai-star-rail"
+    ],
+    "license": "CC BY-NC 4.0",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/tingyun--lingxiaotian.webp",
+    "sourceUrl": "https://codexpet.top/pets/tingyun--lingxiaotian",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- tingyun--lingxiaotian",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet tingyun--lingxiaotian\""
+  },
+  {
+    "slug": "tiny-crt--chochou",
+    "name": "Tiny CRT",
+    "localizedNames": {},
+    "description": "A tiny beige retro CRT terminal monitor with a green phosphor face for Codex, with no arms or legs.",
+    "author": "chochou",
+    "authorHandle": "chochou",
+    "authorUrl": "",
+    "category": "Objects & Props",
+    "collections": [],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/tiny-crt--chochou.webp",
+    "sourceUrl": "https://codexpet.top/pets/tiny-crt--chochou",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- tiny-crt--chochou",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet tiny-crt--chochou\""
+  },
+  {
+    "slug": "vertin--chenxin-dlut",
+    "name": "Vertin",
+    "localizedNames": {
+      "en": "Vertin",
+      "zh": "维尔汀"
+    },
+    "description": "",
+    "author": "Xin Chen",
+    "authorHandle": "chenxin-dlut",
+    "authorUrl": "https://github.com/chenxin-dlut",
+    "category": "Game Characters",
+    "collections": [
+      "reverse-1999"
+    ],
+    "license": "Personal non-commercial fan use",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/vertin--chenxin-dlut.webp",
+    "sourceUrl": "https://codexpet.top/pets/vertin--chenxin-dlut",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- vertin--chenxin-dlut",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet vertin--chenxin-dlut\""
+  },
+  {
+    "slug": "violet--lazenca",
+    "name": "Violet",
+    "localizedNames": {
+      "en": "Violet",
+      "zh": "薇尔莉特"
+    },
+    "description": "A tiny chibi digital pet inspired by Violet Evergarden with blonde hair, blue eyes, ribboned dress, and delicate mechanical gloves.",
+    "author": "Lazenca",
+    "authorHandle": "lazenca",
+    "authorUrl": "https://codex-pets.net/users/lazenca",
+    "category": "Anime Characters",
+    "collections": [
+      "violet-evergarden"
+    ],
+    "license": "Non-commercial repository redistribution authorized by the original asset creator; permission confirmed by the repository maintainer on 2026-07-18.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/violet--lazenca.webp",
+    "sourceUrl": "https://codexpet.top/pets/violet--lazenca",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- violet--lazenca",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet violet--lazenca\""
+  },
+  {
+    "slug": "wakaba-mutsumi--carambola",
+    "name": "Wakaba Mutsumi",
+    "localizedNames": {
+      "en": "Wakaba Mutsumi",
+      "zh": "若叶睦"
+    },
+    "description": "A chibi fan-art Codex pet inspired by Wakaba Mutsumi, with pale mint hair, sleepy gold eyes, gothic stage styling, and a cucumber-eating jumping animation.",
+    "author": "Carambola",
+    "authorHandle": "Carambola",
+    "authorUrl": "",
+    "category": "Anime Characters",
+    "collections": [],
+    "license": "Non-commercial only. AI-assisted fan-art Codex pet submission by Carambola; no official affiliation or commercial use permitted.",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/wakaba-mutsumi--carambola.webp",
+    "sourceUrl": "https://codexpet.top/pets/wakaba-mutsumi--carambola",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- wakaba-mutsumi--carambola",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet wakaba-mutsumi--carambola\""
+  },
+  {
+    "slug": "wally--wally025",
+    "name": "Wally",
+    "localizedNames": {},
+    "description": "",
+    "author": "Wally Pet Contributors",
+    "authorHandle": "wally025",
+    "authorUrl": "https://github.com/wally025",
+    "category": "Mascots",
+    "collections": [],
+    "license": "MIT License",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/wally--wally025.webp",
+    "sourceUrl": "https://codexpet.top/pets/wally--wally025",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- wally--wally025",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet wally--wally025\""
+  },
+  {
+    "slug": "xian-xiao-lu--qingyunagi",
+    "name": "Xian Xiao Lu",
+    "localizedNames": {},
+    "description": "",
+    "author": "qingyunAGI",
+    "authorHandle": "qingyunAGI",
+    "authorUrl": "https://github.com/qingyunAGI",
+    "category": "Fantasy Creatures",
+    "collections": [],
+    "license": "MIT License",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/xian-xiao-lu--qingyunagi.webp",
+    "sourceUrl": "https://codexpet.top/pets/xian-xiao-lu--qingyunagi",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- xian-xiao-lu--qingyunagi",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet xian-xiao-lu--qingyunagi\""
+  },
+  {
+    "slug": "yier--gbn666",
+    "name": "Yi Er",
+    "localizedNames": {},
+    "description": "",
+    "author": "Guo Beining",
+    "authorHandle": "gbn666",
+    "authorUrl": "https://github.com/gbn666",
+    "category": "Original Characters",
+    "collections": [],
+    "license": "MIT License",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/yier--gbn666.webp",
+    "sourceUrl": "https://codexpet.top/pets/yier--gbn666",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- yier--gbn666",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet yier--gbn666\""
+  },
+  {
+    "slug": "yoimiya--chenxin-dlut",
+    "name": "Yoimiya",
+    "localizedNames": {
+      "en": "Yoimiya",
+      "zh": "宵宫"
+    },
+    "description": "",
+    "author": "Xin Chen",
+    "authorHandle": "chenxin-dlut",
+    "authorUrl": "https://github.com/chenxin-dlut",
+    "category": "Game Characters",
+    "collections": [
+      "genshin-impact"
+    ],
+    "license": "Personal non-commercial fan use",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/yoimiya--chenxin-dlut.webp",
+    "sourceUrl": "https://codexpet.top/pets/yoimiya--chenxin-dlut",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- yoimiya--chenxin-dlut",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet yoimiya--chenxin-dlut\""
+  },
+  {
+    "slug": "yuanzai--gaming33",
+    "name": "Yuanzai",
+    "localizedNames": {},
+    "description": "",
+    "author": "Gaming33",
+    "authorHandle": "Gaming33",
+    "authorUrl": "https://github.com/Gaming33",
+    "category": "Fantasy Creatures",
+    "collections": [],
+    "license": "MIT License",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/yuanzai--gaming33.webp",
+    "sourceUrl": "https://codexpet.top/pets/yuanzai--gaming33",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- yuanzai--gaming33",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet yuanzai--gaming33\""
+  },
+  {
+    "slug": "yume-boundary--andy-meow",
+    "name": "Yume",
+    "localizedNames": {},
+    "description": "An elegant, curious boundary-exploring research companion with calm confidence.",
+    "author": "AndyMeow",
+    "authorHandle": "andy-meow",
+    "authorUrl": "",
+    "category": "Original Characters",
+    "collections": [],
+    "license": "Unknown license; public Codex Pets upload; no explicit repository redistribution license was provided.",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/yume-boundary--andy-meow.webp",
+    "sourceUrl": "https://codexpet.top/pets/yume-boundary--andy-meow",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- yume-boundary--andy-meow",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet yume-boundary--andy-meow\""
+  },
+  {
+    "slug": "yuzubou--keseras34938976",
+    "name": "Yuzubou",
+    "localizedNames": {},
+    "description": "",
+    "author": "Keseras34938976",
+    "authorHandle": "Keseras34938976",
+    "authorUrl": "https://github.com/Keseras34938976",
+    "category": "Original Characters",
+    "collections": [],
+    "license": "MIT License",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/yuzubou--keseras34938976.webp",
+    "sourceUrl": "https://codexpet.top/pets/yuzubou--keseras34938976",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- yuzubou--keseras34938976",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet yuzubou--keseras34938976\""
+  },
+  {
+    "slug": "zani--chenxin-dlut",
+    "name": "Zani",
+    "localizedNames": {
+      "en": "Zani",
+      "zh": "赞妮"
+    },
+    "description": "",
+    "author": "Xin Chen",
+    "authorHandle": "chenxin-dlut",
+    "authorUrl": "https://github.com/chenxin-dlut",
+    "category": "Game Characters",
+    "collections": [
+      "wuthering-waves"
+    ],
+    "license": "Personal non-commercial fan use",
+    "spriteVersionNumber": 1,
+    "preview": "/catalog/pets/zani--chenxin-dlut.webp",
+    "sourceUrl": "https://codexpet.top/pets/zani--chenxin-dlut",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- zani--chenxin-dlut",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet zani--chenxin-dlut\""
+  },
+  {
+    "slug": "zhengyin--noonwake",
+    "name": "Zhengyin",
+    "localizedNames": {
+      "en": "Zhengyin",
+      "zh": "正音"
+    },
+    "description": "A calm jade-robed guardian who turns hard technical judgment into clear next steps.",
+    "author": "Noonwake",
+    "authorHandle": "noonwake-ai",
+    "authorUrl": "https://pets.usefulmint.com/?utm_source=awesome_codex_pet&utm_medium=directory&utm_campaign=founding_five&utm_content=zhengyin_listing",
+    "category": "Mascots",
+    "collections": [],
+    "license": "Noonwake Zhengyin Pet License: directory redistribution authorized; installation and use as a Codex pet permitted; Noonwake retains character and artwork rights; no separate extraction or republication without authorization.",
+    "spriteVersionNumber": 2,
+    "preview": "/catalog/pets/zhengyin--noonwake.webp",
+    "sourceUrl": "https://codexpet.top/pets/zhengyin--noonwake",
+    "installCommandMac": "curl -fsSL https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.sh | bash -s -- zhengyin--noonwake",
+    "installCommandWindows": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"iwr -UseB https://raw.githubusercontent.com/legeling/awesome-codex-pet/main/scripts/install-pet.ps1 | iex; Install-CodexPet zhengyin--noonwake\""
+  }
+]

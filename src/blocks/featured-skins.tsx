@@ -1,11 +1,11 @@
+import { getFeaturedSkins } from '@/data/catalog';
 import { getTranslations } from 'next-intl/server';
 
 import { Link } from '@/core/i18n/navigation';
-import { getFeaturedSkins } from '@/data/skins';
+import { cn } from '@/lib/utils';
 import { SkinCard } from '@/components/skin-card';
 import { SkinGrid } from '@/components/skin-grid';
 import { buttonVariants } from '@/components/ui/button';
-import { cn } from '@/lib/utils';
 
 export async function FeaturedSkins() {
   const t = await getTranslations('gallery');
@@ -18,7 +18,7 @@ export async function FeaturedSkins() {
           <h2 className="text-3xl font-bold tracking-tight">
             {t('featured.title')}
           </h2>
-          <p className="mt-2 text-muted-foreground">
+          <p className="text-muted-foreground mt-2">
             {t('featured.description')}
           </p>
         </div>
@@ -37,8 +37,11 @@ export async function FeaturedSkins() {
           <SkinCard
             key={skin.slug}
             slug={skin.slug}
-            title={t(`skins.${skin.slug}.title`)}
-            categoryLabel={t(`categories.${skin.category}`)}
+            title={skin.title}
+            author={skin.author}
+            appearance={skin.appearance}
+            platforms={skin.platforms}
+            downloadCount={skin.downloadCount}
             preview={skin.preview}
           />
         ))}

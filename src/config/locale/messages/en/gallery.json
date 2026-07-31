@@ -1,33 +1,40 @@
 {
   "nav": {
     "skins": "Skins",
+    "pets": "Pets",
     "install": "Install Guide"
   },
   "hero": {
-    "headline": "Your Codex, Your Canvas",
-    "subheadline": "Free, beautiful background skins for the Codex desktop app. Browse, download, and apply in seconds.",
-    "cta": "Browse Skins",
-    "secondary": "Install Guide"
+    "headline": "Free Codex Skins & Pets",
+    "subheadline": "Browse free Codex themes and animated desktop pets. Download or install instantly — no account, no payment.",
+    "cta_skins": "Browse Free Skins",
+    "cta_pets": "Browse Free Pets",
+    "stats": "{count}+ free resources"
   },
   "featured": {
     "title": "Featured Skins",
-    "description": "Handpicked themes to transform your coding experience.",
+    "description": "Popular themes chosen by the community.",
     "view_all": "View all skins"
   },
   "how_it_works": {
-    "title": "Three steps to a beautiful Codex",
-    "step1_title": "Install the tool",
-    "step1_desc": "Download Codex Dream Skin from GitHub — works on macOS and Windows.",
-    "step2_title": "Pick a skin",
-    "step2_desc": "Browse our gallery and download any skin you like. All free, no login.",
-    "step3_title": "Apply it",
-    "step3_desc": "One click from the menu bar or system tray. Done."
+    "title": "How it works",
+    "step1_title": "Choose",
+    "step1_desc": "Browse skins and pets. Everything is free — no account needed.",
+    "step2_title": "Download or copy",
+    "step2_desc": "Download a theme ZIP, or copy a one-line install command for pets.",
+    "step3_title": "Install",
+    "step3_desc": "Apply skins via Dream Skin, or paste the pet command in your terminal."
   },
   "gallery": {
     "title": "Skin Gallery",
     "description": "All skins are free to download. No login required.",
     "all": "All",
-    "no_results": "No skins found in this category.",
+    "no_results": "No skins found matching your filters.",
+    "search_placeholder": "Search skins by title or author...",
+    "results": "skins",
+    "sort_popular": "Most Popular",
+    "sort_newest": "Newest",
+    "sort_name": "Name",
     "download": "Download",
     "download_free": "Free Download",
     "file_size": "File size",
@@ -36,6 +43,9 @@
     "platform": "Platform",
     "author": "Author",
     "license": "License",
+    "version": "Version",
+    "downloads": "Downloads",
+    "min_version": "Min client version",
     "back_to_gallery": "Back to gallery",
     "related": "You might also like"
   },
@@ -49,72 +59,24 @@
     "nature": "Nature",
     "pop-culture": "Pop Culture"
   },
-  "skins": {
-    "gothic-cathedral": {
-      "title": "Gothic Cathedral",
-      "description": "A solemn cathedral-world horizon for focused work. Dark gothic spires and ethereal fog create an immersive coding atmosphere."
-    },
-    "pink-sakura": {
-      "title": "Pink Sakura",
-      "description": "Soft pink aesthetic with delicate sakura blossoms and warm romantic tones. A dreamy workspace for creative coding."
-    },
-    "fortune-god": {
-      "title": "Fortune God",
-      "description": "Chinese New Year themed skin with the God of Fortune. Bring prosperity and good luck to your coding sessions."
-    },
-    "red-sci-fi": {
-      "title": "Red Sci-Fi",
-      "description": "Bold red futuristic theme with holographic elements and a sweeping horizon. Clean, modern, and inspiring."
-    },
-    "green-leaf": {
-      "title": "Green Leaf",
-      "description": "Fresh green nature theme with gentle leaf motifs. Clean and calming, perfect for focused deep work."
-    },
-    "enfp-creative": {
-      "title": "ENFP Creative",
-      "description": "Colorful and energetic creative theme inspired by the ENFP personality. Brainstorm, prototype, and ship with enthusiasm."
-    },
-    "purple-butterfly": {
-      "title": "Purple Butterfly",
-      "description": "Dreamy purple-blue gradient with sparkles and butterflies. An enchanting workspace for inspired coding."
-    },
-    "cyan-miku": {
-      "title": "Cyan Miku",
-      "description": "Vibrant cyan-blue theme inspired by virtual idol aesthetics. Code with your favorite virtual companion."
-    },
-    "stage-dark-gold": {
-      "title": "Stage Dark Gold",
-      "description": "Luxurious black and gold theatrical theme with dramatic stage lighting. Elegant and commanding."
-    }
-  },
-  "faq": {
-    "title": "Frequently Asked Questions",
-    "what_is_q": "What is Codex Dream Skin?",
-    "what_is_a": "An open-source tool that lets you customize the Codex desktop app with beautiful background images via local CDP injection. It doesn't modify any official binaries.",
-    "safe_q": "Is it safe to use?",
-    "safe_a": "Yes. It uses local loopback CDP injection only — no network access, no binary patches, no code signing changes. All UI controls remain native.",
-    "platforms_q": "Which platforms are supported?",
-    "platforms_a": "macOS and Windows. The tool provides native menu bar (macOS) or system tray (Windows) integration.",
-    "custom_q": "Can I use my own images?",
-    "custom_a": "Absolutely. Any 16:9 image works. We recommend 2560x1440 for the sharpest results.",
-    "free_q": "Are the skins really free?",
-    "free_a": "Yes. All skins on this site are free to download and use. The Codex Dream Skin tool itself is MIT licensed."
-  },
   "cta": {
-    "headline": "Make Codex truly yours",
-    "subheadline": "Download a skin, apply it in one click, and code in an environment that inspires you.",
-    "button": "Browse all skins"
+    "headline": "All resources are free",
+    "subheadline": "Browse skins and pets, download or install instantly. No account, no payment — ever.",
+    "button": "Browse all free resources"
   },
   "footer": {
-    "tagline": "Free skins for Codex.",
+    "tagline": "Free Codex skins & pets.",
     "gallery": "Gallery",
     "all_skins": "All Skins",
+    "all_pets": "All Pets",
     "install_guide": "Install Guide",
     "resources": "Resources",
     "github_tool": "Dream Skin Tool",
+    "github_pets": "Codex Pet Repo",
     "about": "About",
     "legal": "Legal",
     "privacy": "Privacy Policy",
-    "terms": "Terms of Service"
+    "terms": "Terms of Service",
+    "free_notice": "All resources are free."
   }
 }

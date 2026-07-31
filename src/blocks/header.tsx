@@ -7,8 +7,9 @@ export async function Header() {
 
   const navLinks = [
     { href: '/skins', label: t('nav.skins') },
+    { href: '/pets', label: t('nav.pets') },
     { href: '/install-guide', label: t('nav.install') },
   ];
 
-  return <SiteHeader navLinks={navLinks} />;
+  return <SiteHeader navLinks={navLinks} publicMode />;
 }

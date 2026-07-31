@@ -3,16 +3,13 @@ import type { ComponentType, SVGProps } from 'react';
 import { Link } from '@/core/i18n/navigation';
 import { envConfigs } from '@/config';
 import { cn } from '@/lib/utils';
-import { BuiltWithShipAny } from '@/components/built-with-shipany';
 import { LocaleSelector } from '@/components/locale-selector';
 
 export interface FooterColumn {
   title: string;
-  /** external: open in a new tab. Off-site (http) hrefs always open in a new tab. */
   links: { label: string; href: string; external?: boolean }[];
 }
 
-/** Off-site URLs render as plain <a>; internal paths use the locale-aware Link. */
 const isExternalHref = (href: string) => /^https?:\/\//.test(href);
 
 export interface FooterSocial {
@@ -26,11 +23,13 @@ export function SiteFooter({
   columns,
   socials,
   copyright,
+  freeNotice,
 }: {
   tagline?: string;
   columns?: FooterColumn[];
   socials?: FooterSocial[];
   copyright?: string;
+  freeNotice?: string;
 }) {
   const year = new Date().getFullYear();
 
@@ -88,7 +87,6 @@ export function SiteFooter({
           </div>
         )}
 
-        {/* Socials + language row */}
         <div className="mt-8 flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
           {socials && socials.length > 0 ? (
             <div className="flex items-center gap-5">
@@ -114,9 +112,10 @@ export function SiteFooter({
           />
         </div>
 
-        {/* Bottom bar */}
         <div className="mt-6 flex flex-col gap-3 border-t border-neutral-800 pt-5 sm:flex-row sm:items-center sm:justify-between">
-          <BuiltWithShipAny />
+          {freeNotice && (
+            <span className="text-sm text-neutral-400">{freeNotice}</span>
+          )}
           <span className="text-sm text-neutral-400">
             {copyright ||
               `© ${year} ${envConfigs.app_name}. All rights reserved.`}

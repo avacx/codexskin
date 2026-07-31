@@ -15,14 +15,6 @@ function GithubIcon(props: SVGProps<SVGSVGElement>) {
   );
 }
 
-function XIcon(props: SVGProps<SVGSVGElement>) {
-  return (
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" {...props}>
-      <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z" />
-    </svg>
-  );
-}
-
 export async function Footer() {
   const t = await getTranslations('gallery');
 
@@ -31,6 +23,7 @@ export async function Footer() {
       title: t('footer.gallery'),
       links: [
         { label: t('footer.all_skins'), href: '/skins' },
+        { label: t('footer.all_pets'), href: '/pets' },
         { label: t('footer.install_guide'), href: '/install-guide' },
       ],
     },
@@ -40,6 +33,11 @@ export async function Footer() {
         {
           label: t('footer.github_tool'),
           href: 'https://github.com/Fei-Away/Codex-Dream-Skin',
+          external: true,
+        },
+        {
+          label: t('footer.github_pets'),
+          href: 'https://github.com/legeling/awesome-codex-pet',
           external: true,
         },
         { label: t('footer.about'), href: '/about' },
@@ -60,7 +58,6 @@ export async function Footer() {
       href: 'https://github.com/Fei-Away/Codex-Dream-Skin',
       label: 'GitHub',
     },
-    { icon: XIcon, href: 'https://x.com', label: 'X' },
   ];
 
   return (
@@ -68,6 +65,7 @@ export async function Footer() {
       tagline={t('footer.tagline')}
       columns={columns}
       socials={socials}
+      freeNotice={t('footer.free_notice')}
     />
   );
 }

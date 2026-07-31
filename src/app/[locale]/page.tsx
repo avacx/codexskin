@@ -1,14 +1,16 @@
 import type { Metadata } from 'next';
+import { getCatalogStats } from '@/data/catalog';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 
 import { envConfigs } from '@/config';
 import { defaultLocale, locales } from '@/config/locale';
-import { Footer } from '@/blocks/footer';
-import { Header } from '@/blocks/header';
-import { GalleryHero } from '@/blocks/gallery-hero';
+import { FeaturedPets } from '@/blocks/featured-pets';
 import { FeaturedSkins } from '@/blocks/featured-skins';
-import { HowItWorks } from '@/blocks/how-it-works';
+import { Footer } from '@/blocks/footer';
 import { GalleryCTA } from '@/blocks/gallery-cta';
+import { GalleryHero } from '@/blocks/gallery-hero';
+import { Header } from '@/blocks/header';
+import { HowItWorks } from '@/blocks/how-it-works';
 
 export const revalidate = 3600;
 
@@ -19,14 +21,15 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'gallery' });
+  const stats = getCatalogStats();
 
   const urlFor = (loc: string) =>
     loc === defaultLocale ? envConfigs.app_url : `${envConfigs.app_url}/${loc}`;
 
   const title =
     locale === 'zh'
-      ? 'Codex 皮肤与桌面主题免费下载 | TheCodexSkin'
-      : 'Free Codex Skins & Desktop Themes | TheCodexSkin';
+      ? `免费 Codex 皮肤与桌面宠物下载 | TheCodexSkin`
+      : `Free Codex Skins & Pets (${stats.totalResources}+) | TheCodexSkin`;
 
   return {
     title,
@@ -55,7 +58,7 @@ export default async function HomePage({
     name: 'TheCodexSkin',
     url: envConfigs.app_url,
     description:
-      'Free, beautiful background skins for the Codex desktop app',
+      'Free skins, themes, and animated desktop pets for the Codex app',
     inLanguage: ['en', 'zh'],
   };
 
@@ -69,6 +72,7 @@ export default async function HomePage({
       <main>
         <GalleryHero />
         <FeaturedSkins />
+        <FeaturedPets />
         <HowItWorks />
         <GalleryCTA />
       </main>

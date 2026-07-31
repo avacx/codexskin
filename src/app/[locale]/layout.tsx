@@ -8,7 +8,6 @@ import { routing } from '@/core/i18n/config';
 import { envConfigs } from '@/config';
 import { Analytics } from '@/components/analytics';
 import { CustomerService } from '@/components/customer-service';
-import { GoogleOneTap } from '@/components/google-one-tap';
 import { Toaster } from '@/components/ui/sonner';
 
 import '../globals.css';
@@ -21,14 +20,18 @@ export const metadata: Metadata = {
   },
   description: envConfigs.app_description,
   keywords: [
-    'Codex skin',
-    'Codex theme',
-    'Codex background',
-    'Codex Dream Skin',
-    'Codex desktop customization',
+    'Codex skins',
     'free Codex skins',
+    'Codex themes',
+    'Codex pets',
+    'free Codex pets',
+    'Codex desktop pet',
+    'Codex Dream Skin',
+    'Codex background',
+    'Codex desktop customization',
     'Codex 皮肤',
     'Codex 主题',
+    'Codex 宠物',
   ],
   authors: [{ name: 'TheCodexSkin', url: 'https://thecodexskin.com' }],
   icons: {
@@ -78,7 +81,6 @@ export default async function LocaleLayout({
         >
           <NextIntlClientProvider>{children}</NextIntlClientProvider>
           <Toaster position="top-center" richColors />
-          <GoogleOneTap />
         </ThemeProvider>
         <Analytics />
         <CustomerService />

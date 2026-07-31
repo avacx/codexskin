@@ -1,13 +1,13 @@
 import type { MetadataRoute } from 'next';
+import { getAllPetSlugs, getAllSkinSlugs } from '@/data/catalog';
 
 import { envConfigs } from '@/config';
 import { defaultLocale, locales } from '@/config/locale';
-import { getBlogPosts } from '@/content/posts';
-import { getAllSkinSlugs } from '@/data/skins';
 
 const STATIC_PATHS = [
   '',
   '/skins',
+  '/pets',
   '/install-guide',
   '/about',
   '/privacy-policy',
@@ -34,11 +34,12 @@ function entry(
   };
 }
 
-export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+export default function sitemap(): MetadataRoute.Sitemap {
   const pages = STATIC_PATHS.map((path) =>
     entry(path, {
       changeFrequency: path === '' ? 'weekly' : 'monthly',
-      priority: path === '' ? 1 : path === '/skins' ? 0.9 : 0.7,
+      priority:
+        path === '' ? 1 : path === '/skins' || path === '/pets' ? 0.9 : 0.7,
     })
   );
 
@@ -49,13 +50,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     })
   );
 
-  const posts = (await getBlogPosts(defaultLocale)).map((post) =>
-    entry(`/blog/${post.slug}`, {
-      lastModified: post.createdAt,
+  const petPages = getAllPetSlugs().map((slug) =>
+    entry(`/pets/${slug}`, {
       changeFrequency: 'monthly',
-      priority: 0.6,
+      priority: 0.7,
     })
   );
 
-  return [...pages, ...skinPages, ...posts];
+  return [...pages, ...skinPages, ...petPages];
 }
